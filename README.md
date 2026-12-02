@@ -17,3 +17,8 @@ discovery endpoints, no keys, no payments. MIT licensed.
 Read block timestamps for the window edges before you call a window "one day": Base has produced a block every 0.2 s since 2026-11-05.
 
 Write-ups: https://telegra.ph/22-x402-sellers-kept-the-same-buyers-three-days-running-Base-Nov-29-Dec-2-2026-12-02
+
+## Data
+
+- `data/stable-repeat-sellers-2026-12-02.md`: the 22 Base x402 sellers that kept the same (≥2, non-sweep) payers across three consecutive 24 h windows (Nov 29 – Dec 2, 2026), with USDC per window.
+- `data/repeat-seller-stability-3windows-2026-12-02.json`: window-pair sets (34 → 32, overlap 23) behind that table.
