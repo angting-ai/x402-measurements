@@ -1,0 +1,415 @@
+{
+ "0x17cd53c04d707ef0dd615ef56c633f02915a7905": {
+  "url": "https://keyring-agent.blockchhub.link/api/send-native",
+  "pr": 1760,
+  "total": 2804,
+  "auth_usdc": 48.85,
+  "payers": 977
+ },
+ "0x7284d41b5b852f2bd4c99bdf95043d84452d299c": {
+  "url": "https://ax1-new.vercel.app/api/dashboard/q-verdict/resource",
+  "pr": 9940,
+  "total": 11901,
+  "auth_usdc": 1449.7275,
+  "payers": 465
+ },
+ "0x8b29dabd6fbb5a09dacbc7978eaed66a8540721d": {
+  "url": "https://x402.clashofcoins.com/shop/x402/buy",
+  "pr": 2232,
+  "total": 4075,
+  "auth_usdc": 111.683,
+  "payers": 301
+ },
+ "0x589a2314a2e05f45e40c4823da3ba58d421db3d8": {
+  "url": "https://www.api-xpay.com/x402/payment",
+  "pr": 2180,
+  "total": 3283,
+  "auth_usdc": 693.72,
+  "payers": 8
+ },
+ "0x6d6e695b09861467c7d462f5aaf31cf3540b9192": {
+  "url": "https://api.aidress.ai/pay/agent_exa_ai",
+  "pr": 9116,
+  "total": 10064,
+  "auth_usdc": 9.583,
+  "payers": 25
+ },
+ "0xe9030014f5dae217d0a152f02a043567b16c1abf": {
+  "url": "https://blockrun.ai/api/v1/audio/generations",
+  "pr": 2372,
+  "total": 7557,
+  "auth_usdc": 155.289209,
+  "payers": 40
+ },
+ "0xc751344ee09b5159160173f77d4a1169bcd386a1": {
+  "url": "https://glim.sh/api/v1/github/search",
+  "pr": 5968,
+  "total": 6938,
+  "auth_usdc": 2.201,
+  "payers": 11
+ },
+ "0x213c8d7434e2ae7aa1c392767c5120778d413215": {
+  "url": "https://cheaptokens.ai/api/buy",
+  "pr": 4244,
+  "total": 11262,
+  "auth_usdc": 98.16,
+  "payers": 10
+ },
+ "0x617da9383fba67e86137bc4924b8b7e400fb7c9e": {
+  "url": "https://www.blockchainiq.co/api/x402/v1/cardano/certificates",
+  "pr": 5380,
+  "total": 6090,
+  "auth_usdc": 2.28,
+  "payers": 7
+ },
+ "0x4aabe17c239ef71c3a26ba7c2b3e0aebbfc1df26": {
+  "url": "https://agi.apify.com/protocols/x402/prepaid-tokens",
+  "pr": 4432,
+  "total": 4668,
+  "auth_usdc": 10.0,
+  "payers": 4
+ },
+ "0x480cd46e6fade651a0437deadda53d5c8e7d846a": {
+  "url": "https://api.bitrefill.com/x402/invoice/create",
+  "pr": 6316,
+  "total": 6794,
+  "auth_usdc": 28447.369647,
+  "payers": 178
+ },
+ "0x3291e96b3bff7ed56e3ca8364273c5b4654b2b37": {
+  "url": "https://laso.finance/auth",
+  "pr": 4016,
+  "total": 6827,
+  "auth_usdc": 5.005,
+  "payers": 2
+ },
+ "0x4df66b6c140778fe0717880a7c6dde5ea53acdea": {
+  "url": "https://api.kadec0.xyz/v1/cve",
+  "pr": 2764,
+  "total": 3106,
+  "auth_usdc": 10.06,
+  "payers": 5
+ },
+ "0x325bdf6f7efab24a2210c48c1b64cab2eae1d430": {
+  "url": "https://stableenrich.dev/api/companyenrich/properties-enrich",
+  "pr": 3368,
+  "total": 4615,
+  "auth_usdc": 42.815,
+  "payers": 41
+ },
+ "0x9fb365e4e9385e2a39febad70368267e6f571d9a": {
+  "url": "https://win.oneshotagent.com/v1/tools/changes",
+  "pr": 3568,
+  "total": 4910,
+  "auth_usdc": 28.692796,
+  "payers": 7
+ },
+ "0x942bd3e3073543c674efc0c378d5bce20f9120c1": {
+  "url": "https://api.arkm.com/x402/intelligence/entities/updates",
+  "pr": 7324,
+  "total": 8059,
+  "auth_usdc": 1.2,
+  "payers": 5
+ },
+ "0xf732ea490c5766071785a2310523f7fa2cebb829": {
+  "url": "https://agent.pocket.network/v1/agentsearch-web-render-v1",
+  "pr": 5512,
+  "total": 6175,
+  "auth_usdc": 19.66,
+  "payers": 52
+ },
+ "0x2880edfff13100677bf97a3cbdf3bc34771c4e5e": {
+  "url": "https://agent.halowerk.com/v1/a2a-card-validate",
+  "pr": 5904,
+  "total": 7366,
+  "auth_usdc": 10.919,
+  "payers": 9
+ },
+ "0x07f067959297767c887dbfa3c72379c66e82a045": {
+  "url": "https://stablestudio.dev/api/upload",
+  "pr": 3992,
+  "total": 5488,
+  "auth_usdc": 12.63,
+  "payers": 4
+ },
+ "0x93053f1e7a5efeda532fe69cbbe43cbec3a0f13f": {
+  "url": "https://api.nansen.ai/api/v1/perp-screener",
+  "pr": 6676,
+  "total": 8498,
+  "auth_usdc": 3.24,
+  "payers": 21
+ },
+ "0x8c128f1ee62bb5e47867cfbae2ad89be325df1b2": {
+  "url": "https://agent-arcade.use.x402atlas.com/gridlock/check",
+  "pr": 8708,
+  "total": 8963,
+  "auth_usdc": 3.495,
+  "payers": 4
+ },
+ "0x9dba414637c611a16bea6f0796bfcbcbdc410df8": {
+  "url": "https://twit-api-production-de12.up.railway.app/tweets/search",
+  "pr": 4372,
+  "total": 4814,
+  "auth_usdc": 5.2465,
+  "payers": 5
+ },
+ "0xa969a3127dcc74b2989a4b4e45ae61b81093164a": {
+  "url": "https://x402-agent-tools.nerolabs.workers.dev/ai-answers",
+  "pr": 12268,
+  "total": 12961,
+  "auth_usdc": 1.41,
+  "payers": 2
+ },
+ "0x28410eac7393dba041cd5a92eefe7a8e834310bb": {
+  "url": "https://companies.use.x402atlas.com/czech-company-data",
+  "pr": 8076,
+  "total": 8331,
+  "auth_usdc": 1.505,
+  "payers": 2
+ },
+ "0x5c3351bf0843e533054e87e05b20486f25b04254": {
+  "url": "https://x402.nexari.cloud/transcribe/10min",
+  "pr": 3868,
+  "total": 4549,
+  "auth_usdc": 1.26,
+  "payers": 1
+ },
+ "0x52ab53912d37759b2ad364f22dd06b16714b6c06": {
+  "url": "https://africa.lonestaroracle.xyz/pulse",
+  "pr": 5764,
+  "total": 6044,
+  "auth_usdc": 6.225,
+  "payers": 4
+ },
+ "0x4300bdc396a84e5a9e5612e8ef83c1a589732759": {
+  "url": "https://api.agentline.cloud/v1/billing/topup/x402/pay",
+  "pr": 3296,
+  "total": 4169,
+  "auth_usdc": 5.0,
+  "payers": 1
+ },
+ "0x44adc7d3199486730d6346f2dc2424de97124700": {
+  "url": "https://stormstation247.com/api/radar",
+  "pr": 4220,
+  "total": 5182,
+  "auth_usdc": 9.491,
+  "payers": 1
+ },
+ "0x88a4cdea106f18e919613a4eaed8efdb2183e9ea": {
+  "url": "https://ladyfortunalx402.vercel.app/api/fortune",
+  "pr": 2348,
+  "total": 2743,
+  "auth_usdc": 149.56,
+  "payers": 1
+ },
+ "0xd5ba9711a3d052846a3695c70e7fcb8b3168fe7d": {
+  "url": "https://api.losbeto.xyz/agent-reputation",
+  "pr": 7144,
+  "total": 12850,
+  "auth_usdc": 11.5531,
+  "payers": 4
+ },
+ "0xc23d1dc0f5fce1abffb051e06cb93f0329968b4e": {
+  "url": "https://ask.singitai.app/v1/audio/speech",
+  "pr": 6100,
+  "total": 7077,
+  "auth_usdc": 1.204519,
+  "payers": 7
+ },
+ "0xdd257723b86b4947483905cdacbbbc70facf2ec0": {
+  "url": "https://stabletravel.dev/api/flightaware/airports/BLR/flights/scheduled-departures",
+  "pr": 8872,
+  "total": 10179,
+  "auth_usdc": 1.188,
+  "payers": 5
+ },
+ "0xabf4fabd7c416fb67202e5f9002389fc75e2a9d0": {
+  "url": "https://agent402.tools/api/address-label",
+  "pr": 10348,
+  "total": 15203,
+  "auth_usdc": 1.761022,
+  "payers": 14
+ },
+ "0x1f81da453901d15296c1710af83e0bc0371d39f1": {
+  "url": "https://x402.glassnode.com/v1/metrics/derivatives/futures_funding_rate_perpetual",
+  "pr": 2828,
+  "total": 3187,
+  "auth_usdc": 5.95,
+  "payers": 17
+ },
+ "0x6b7b3cb62a2d7d232bf5e0d030676bfb4f9ba4e5": {
+  "url": "https://api-staging.vapinetwork.ai/x402/decode",
+  "pr": 4032,
+  "total": 5146,
+  "auth_usdc": 9.0,
+  "payers": 9
+ },
+ "0x788b4ca11950879550353d8ae82d1c0af6018454": {
+  "url": "https://kari.mayim-mayim.com/api/bazaar/confession",
+  "pr": 2516,
+  "total": 4190,
+  "auth_usdc": 1.13,
+  "payers": 3
+ },
+ "0xa068f1ce22f3ba6e5f8fb859ada3e9fc8dd11c60": {
+  "url": "https://agents.requestahuman.com/ask/closed",
+  "pr": 4376,
+  "total": 4595,
+  "auth_usdc": 6.0,
+  "payers": 1
+ },
+ "0x6c0752c09e7f6fa6526fcdf40e456a159ebb5621": {
+  "url": "https://x402.agentutility.ai/cve",
+  "pr": 5548,
+  "total": 6250,
+  "auth_usdc": 4.357,
+  "payers": 4
+ },
+ "0x02c2fcafce36b4aadb39625866bc6b1699d83043": {
+  "url": "https://api.socialfetch.dev/v1/facebook/marketplace/search",
+  "pr": 6840,
+  "total": 7650,
+  "auth_usdc": 1.022,
+  "payers": 3
+ },
+ "0x7dd5be069f2d2ead75ec7c3423b116ff043c2629": {
+  "url": "https://x402-gateway-production.up.railway.app/api/crypto/markets",
+  "pr": 2812,
+  "total": 3619,
+  "auth_usdc": 3.447,
+  "payers": 6
+ },
+ "0x66d7c2f952362bfb24fd7f02a9bec9c754ea83bc": {
+  "url": "https://api.strale.io/x402/address-geocode",
+  "pr": 0,
+  "total": 891,
+  "auth_usdc": 6.804,
+  "payers": 1
+ },
+ "0x76a672eee56d29d475b0715cc03b8c99d70ec8a2": {
+  "url": "https://api.sirenic.eu/v1/bodacc/recherche",
+  "pr": 5208,
+  "total": 7160,
+  "auth_usdc": 5.802,
+  "payers": 2
+ },
+ "0x1e44fc9a16dc6c1aeee708ac50d07e1400548232": {
+  "url": "https://api.apivend.dev/v1/carbon-check",
+  "pr": 13980,
+  "total": 14804,
+  "auth_usdc": 1.897,
+  "payers": 5
+ },
+ "0xd5127c961ac2d026c7adda2b8757cb8f307b6ace": {
+  "url": "https://gifs.bot-boyz.biz/v1/mint",
+  "pr": 2468,
+  "total": 4499,
+  "auth_usdc": 4.0,
+  "payers": 3
+ },
+ "0x4e05971e2551d4b20d4001998623d015c65e00b2": {
+  "url": "https://mintguard-x402-api.vercel.app/v1/verdict",
+  "pr": 3720,
+  "total": 4299,
+  "auth_usdc": 1.3822,
+  "payers": 1
+ },
+ "0x6302d9e6dbb22fec3c350551568bb39b4b35ad57": {
+  "url": "https://2captcha.x402.paysponge.com/createTask",
+  "pr": 2112,
+  "total": 2833,
+  "auth_usdc": 1.48,
+  "payers": 7
+ },
+ "0x859717b662a155de713d2ec45bdcad7a8a3232e1": {
+  "url": "https://forensic.launchforce.com/v1/forensics/dilution/AAPL",
+  "pr": 4116,
+  "total": 4885,
+  "auth_usdc": 1.35,
+  "payers": 2
+ },
+ "0x5d07cc2a0fb4eb123a525ca0b51cf6fb485014fc": {
+  "url": "https://x402.apidirect.io/v1/facebook/posts",
+  "pr": 5032,
+  "total": 5436,
+  "auth_usdc": 3.115,
+  "payers": 1
+ },
+ "0x836be278f1739fb4308091cd1852f7971bc19ee2": {
+  "url": "https://api.magentlab.com/api/calc/4peps",
+  "pr": 2216,
+  "total": 2915,
+  "auth_usdc": 1.875,
+  "payers": 2
+ },
+ "0xade02dff58b0316f04cd59806e3fdb4690fe89ab": {
+  "url": "https://stable-deepline.dev/api/company/enrich",
+  "pr": 2068,
+  "total": 2877,
+  "auth_usdc": 2.8,
+  "payers": 1
+ },
+ "0x9b527bc9d84b3bb7fdcf5c75c43ae6ea51286a24": {
+  "url": "https://x402.quantumatlas.xyz/avatar/lipsync/arkit52",
+  "pr": 5704,
+  "total": 9982,
+  "auth_usdc": 1.17,
+  "payers": 2
+ },
+ "0x4466d4a84b7c49a6a094ec6eef4a0712d6dd125e": {
+  "url": "https://api.cn402.com/tg/scan",
+  "pr": 3952,
+  "total": 4209,
+  "auth_usdc": 3.481,
+  "payers": 23
+ },
+ "0x65003c15622f8fbecfa60805777f9c5ae8fb77fc": {
+  "url": "https://inference.agent-layer.tech/v1/packs/large/purchase",
+  "pr": 2232,
+  "total": 2793,
+  "auth_usdc": 3.65,
+  "payers": 1
+ },
+ "0x3e7c9ca818f713f19e126e3b7b37b47dc1411570": {
+  "url": "https://x402.openwebninja.com/play-store-apps/top-grossing-apps",
+  "pr": 5760,
+  "total": 5949,
+  "auth_usdc": 1.936,
+  "payers": 12
+ },
+ "0x32a1ef342b5d6a82bc53208602341474d623e5c3": {
+  "url": "https://x402.orthogonal.com/icypeas/api/find-people",
+  "pr": 2276,
+  "total": 4066,
+  "auth_usdc": 1.41,
+  "payers": 2
+ },
+ "0x75ddd3c42eace13c59ea0cd1141b886a1c70d2a5": {
+  "url": "https://api.messari.io/funding/v1/rounds",
+  "pr": 2772,
+  "total": 3398,
+  "auth_usdc": 27.0,
+  "payers": 1
+ },
+ "0x49b94275661e8d1c85624a48be0b8ae254774b46": {
+  "url": "https://verified-company-brief.vercel.app/api/brief",
+  "pr": 5540,
+  "total": 5958,
+  "auth_usdc": 6.0,
+  "payers": 1
+ },
+ "0xd8ba61a0b0974db0ec8e325c7628470526558e9b": {
+  "url": "https://padelmaps.org/api/x402-crypto/contract-decoder",
+  "pr": 2280,
+  "total": 3914,
+  "auth_usdc": 5.97,
+  "payers": 1
+ },
+ "0xdb5c2df47e4a6df74edeb6de3159ae38b8cc10fd": {
+  "url": "http://apiv2.laevitas.ch/api/v1/futures/liquidations",
+  "pr": 2872,
+  "total": 3532,
+  "auth_usdc": 2.0,
+  "payers": 4
+ }
+}
