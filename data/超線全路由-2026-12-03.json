@@ -1,0 +1,150 @@
+{
+ "window": [
+  64726915,
+  65158914
+ ],
+ "rows": [
+  {
+   "payto": "0x7284d41b5b852f2bd4c99bdf95043d84452d299c",
+   "usdc": 3127.23,
+   "payers": 690,
+   "rep_url": "https://ax1-new.vercel.app/api/dashboard/q-verdict/resource",
+   "listed": 2,
+   "probed": 2,
+   "counts": {
+    "TOOBIG": 2
+   },
+   "examples": {
+    "TOOBIG": [
+     "https://ax1-new.vercel.app/api/dashboard/q-verdict/resource",
+     "https://console.ax1.vc/api/dashboard/q-verdict/resource"
+    ]
+   }
+  },
+  {
+   "payto": "0x88a4cdea106f18e919613a4eaed8efdb2183e9ea",
+   "usdc": 103.03,
+   "payers": 2,
+   "rep_url": "https://ladyfortunalx402.vercel.app/api/fortune",
+   "listed": 1,
+   "probed": 1,
+   "counts": {
+    "HTTP500": 1
+   },
+   "examples": {
+    "HTTP500": [
+     "https://ladyfortunalx402.vercel.app/api/fortune"
+    ]
+   }
+  },
+  {
+   "payto": "0x1e44fc9a16dc6c1aeee708ac50d07e1400548232",
+   "usdc": 9.11,
+   "payers": 2,
+   "rep_url": "https://api.apivend.dev/v1/carbon-check",
+   "listed": 15,
+   "probed": 15,
+   "counts": {
+    "TOOBIG": 7,
+    "OK402": 8
+   },
+   "examples": {
+    "TOOBIG": [
+     "https://api.apivend.dev/v1/carbon-check",
+     "https://api.apivend.dev/v1/company-standing"
+    ],
+    "OK402": [
+     "https://api.apivend.dev/v1/iban-check",
+     "https://api.apivend.dev/v1/invoice-check"
+    ]
+   }
+  },
+  {
+   "payto": "0x6d6e695b09861467c7d462f5aaf31cf3540b9192",
+   "usdc": 3.65,
+   "payers": 26,
+   "rep_url": "https://api.aidress.ai/pay/agent_exa_ai",
+   "listed": 3,
+   "probed": 3,
+   "counts": {
+    "TOOBIG": 2,
+    "OK402": 1
+   },
+   "examples": {
+    "TOOBIG": [
+     "https://api.aidress.ai/pay/agent_exa_ai",
+     "https://api.exa.ai/search"
+    ],
+    "OK402": [
+     "https://api.exa.ai/contents"
+    ]
+   }
+  },
+  {
+   "payto": "0x859717b662a155de713d2ec45bdcad7a8a3232e1",
+   "usdc": 3.15,
+   "payers": 2,
+   "rep_url": "https://forensic.launchforce.com/v1/forensics/dilution/AAPL",
+   "listed": 5,
+   "probed": 5,
+   "counts": {
+    "ClientConnectorDNSError": 5
+   },
+   "examples": {
+    "ClientConnectorDNSError": [
+     "https://forensic.launchforce.com/v1/forensics/dilution/AAPL",
+     "https://forensic.launchforce.com/v1/forensics/incentives/AAPL"
+    ]
+   }
+  },
+  {
+   "payto": "0xdd257723b86b4947483905cdacbbbc70facf2ec0",
+   "usdc": 0.59,
+   "payers": 5,
+   "rep_url": "https://stabletravel.dev/api/flightaware/airports/BLR/flights/scheduled-departures",
+   "listed": 169,
+   "probed": 60,
+   "counts": {
+    "OK402": 45,
+    "TOOBIG": 15
+   },
+   "examples": {
+    "OK402": [
+     "https://stabletravel.dev/api/flightaware/airports",
+     "https://stabletravel.dev/api/flightaware/airports/CDG/weather/observations"
+    ],
+    "TOOBIG": [
+     "https://stabletravel.dev/api/flightaware/airports/BLR/flights/departures",
+     "https://stabletravel.dev/api/flightaware/airports/KJFK/flights/scheduled-departures"
+    ]
+   }
+  },
+  {
+   "payto": "0x8c128f1ee62bb5e47867cfbae2ad89be325df1b2",
+   "usdc": 0.41,
+   "payers": 6,
+   "rep_url": "https://agent-arcade.use.x402atlas.com/gridlock/check",
+   "listed": 162,
+   "probed": 60,
+   "counts": {
+    "OK402": 26,
+    "TOOBIG": 21,
+    "HTTP405": 13
+   },
+   "examples": {
+    "OK402": [
+     "https://agent-arcade.use.x402atlas.com/chess/check",
+     "https://agent-arcade.use.x402atlas.com/shortest-path/check"
+    ],
+    "TOOBIG": [
+     "https://agent-arcade.use.x402atlas.com/gridlock/check",
+     "https://biomedical-grants.use.x402atlas.com/recent"
+    ],
+    "HTTP405": [
+     "https://artifact-inspector.use.x402atlas.com/certificate",
+     "https://artifact-inspector.use.x402atlas.com/file"
+    ]
+   }
+  }
+ ]
+}

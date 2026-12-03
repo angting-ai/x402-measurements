@@ -1,0 +1,36 @@
+[
+ {
+  "url": "https://ax1-new.vercel.app/api/dashboard/q-verdict/resource",
+  "method": "POST",
+  "pr": 9940,
+  "total": 11901,
+  "json": 7454,
+  "accepts": [
+   1,
+   233
+  ],
+  "extensions": {
+   "bazaar": 6190,
+   "builder-code": 458
+  },
+  "bazaar_schema": 4822,
+  "aiohttp_default": "FAIL 400, message=\"Got more than 8190 bytes when readin"
+ },
+ {
+  "url": "https://api.bitrefill.com/x402/invoice/create",
+  "method": "POST",
+  "pr": 6316,
+  "total": 6794,
+  "json": 4742,
+  "accepts": [
+   7,
+   2287
+  ],
+  "extensions": {
+   "bazaar": 1508,
+   "builder-code": 458
+  },
+  "bazaar_schema": 1044,
+  "aiohttp_default": "OK 402"
+ }
+]
