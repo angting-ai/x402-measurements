@@ -1,0 +1,1323 @@
+{
+ "summary": {
+  "routes": 53,
+  "decoded": 53,
+  "with_time_like_key_in_accepts": 17,
+  "with_time_like_key_outside_accepts": 4,
+  "keys_in_accepts": {
+   ".accepts[].extra.minValiditySeconds": 2,
+   ".accepts[].extra.lastValidBlockHeight": 15
+  },
+  "keys_outside": {
+   ".extensions.agentkit.info.issuedAt": 2,
+   ".extensions.agentkit.info.nonce": 2,
+   ".extensions.agentkit.schema.properties.expirationTime": 2,
+   ".extensions.agentkit.schema.properties.issuedAt": 2,
+   ".extensions.agentkit.schema.properties.nonce": 2,
+   ".extensions.agentkit.schema.properties.notBefore": 2,
+   ".extensions.bazaar.info.output.example.feedback.first_invalid_step": 1,
+   ".extensions.bazaar.info.output.example.valid": 1,
+   ".extensions.bazaar.schema.properties.output.properties.example.properties.feedback.properties.first_invalid_step": 1,
+   ".extensions.bazaar.schema.properties.output.properties.example.properties.valid": 1,
+   ".extensions.bazaar.info.output.example.post.author.verification.records[].valid": 1
+  },
+  "accepts_key_union": [
+   ".accepts",
+   ".accepts[].amount",
+   ".accepts[].asset",
+   ".accepts[].extra",
+   ".accepts[].extra.acceptId",
+   ".accepts[].extra.assetTransferMethod",
+   ".accepts[].extra.assets",
+   ".accepts[].extra.assets[].address",
+   ".accepts[].extra.assets[].authorizationVersions",
+   ".accepts[].extra.assets[].decimals",
+   ".accepts[].extra.assets[].symbol",
+   ".accepts[].extra.breakdown",
+   ".accepts[].extra.breakdown.search",
+   ".accepts[].extra.feePayer",
+   ".accepts[].extra.lastValidBlockHeight",
+   ".accepts[].extra.merchant",
+   ".accepts[].extra.minValiditySeconds",
+   ".accepts[].extra.name",
+   ".accepts[].extra.recentBlockhash",
+   ".accepts[].extra.tier",
+   ".accepts[].extra.totalUsd",
+   ".accepts[].extra.transactionVersions",
+   ".accepts[].extra.verifyingContract",
+   ".accepts[].extra.version",
+   ".accepts[].maxTimeoutSeconds",
+   ".accepts[].network",
+   ".accepts[].payTo",
+   ".accepts[].scheme"
+  ]
+ },
+ "rows": [
+  {
+   "url": "https://ax1-new.vercel.app/api/dashboard/q-verdict/resource",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.name",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://console.ax1.vc/api/dashboard/q-verdict/resource",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.name",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://api.apivend.dev/v1/carbon-check",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.name",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://api.apivend.dev/v1/carbon-check",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.name",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://api.apivend.dev/v1/company-standing",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.name",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://api.apivend.dev/v1/company-standing",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.name",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://api.apivend.dev/v1/counterparty-check",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.name",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://api.apivend.dev/v1/counterparty-check",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.name",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://api.apivend.dev/v1/sanctions-screen",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.name",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://api.apivend.dev/v1/sanctions-screen",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.name",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://api.apivend.dev/v1/sanctions-screen/batch",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.name",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://api.apivend.dev/v1/token-check",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.name",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://api.apivend.dev/v1/token-check",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.name",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://api.apivend.dev/v1/token-verdict",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.name",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://api.apivend.dev/v1/token-verdict",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.name",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://api.aidress.ai/pay/agent_exa_ai",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.acceptId",
+    ".accepts[].extra.assetTransferMethod",
+    ".accepts[].extra.assets",
+    ".accepts[].extra.assets[].address",
+    ".accepts[].extra.assets[].authorizationVersions",
+    ".accepts[].extra.assets[].decimals",
+    ".accepts[].extra.assets[].symbol",
+    ".accepts[].extra.breakdown",
+    ".accepts[].extra.breakdown.search",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.minValiditySeconds",
+    ".accepts[].extra.name",
+    ".accepts[].extra.totalUsd",
+    ".accepts[].extra.transactionVersions",
+    ".accepts[].extra.verifyingContract",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [
+    ".accepts[].extra.minValiditySeconds"
+   ],
+   "time_like_outside": [
+    ".extensions.agentkit.info.issuedAt",
+    ".extensions.agentkit.info.nonce",
+    ".extensions.agentkit.schema.properties.expirationTime",
+    ".extensions.agentkit.schema.properties.issuedAt",
+    ".extensions.agentkit.schema.properties.nonce",
+    ".extensions.agentkit.schema.properties.notBefore"
+   ]
+  },
+  {
+   "url": "https://api.exa.ai/search",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.acceptId",
+    ".accepts[].extra.assetTransferMethod",
+    ".accepts[].extra.assets",
+    ".accepts[].extra.assets[].address",
+    ".accepts[].extra.assets[].authorizationVersions",
+    ".accepts[].extra.assets[].decimals",
+    ".accepts[].extra.assets[].symbol",
+    ".accepts[].extra.breakdown",
+    ".accepts[].extra.breakdown.search",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.minValiditySeconds",
+    ".accepts[].extra.name",
+    ".accepts[].extra.totalUsd",
+    ".accepts[].extra.transactionVersions",
+    ".accepts[].extra.verifyingContract",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [
+    ".accepts[].extra.minValiditySeconds"
+   ],
+   "time_like_outside": [
+    ".extensions.agentkit.info.issuedAt",
+    ".extensions.agentkit.info.nonce",
+    ".extensions.agentkit.schema.properties.expirationTime",
+    ".extensions.agentkit.schema.properties.issuedAt",
+    ".extensions.agentkit.schema.properties.nonce",
+    ".extensions.agentkit.schema.properties.notBefore"
+   ]
+  },
+  {
+   "url": "https://stabletravel.dev/api/flightaware/airports/BLR/flights/departures",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.lastValidBlockHeight",
+    ".accepts[].extra.name",
+    ".accepts[].extra.recentBlockhash",
+    ".accepts[].extra.transactionVersions",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [
+    ".accepts[].extra.lastValidBlockHeight"
+   ],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://stabletravel.dev/api/flightaware/airports/KJFK/flights/scheduled-departures",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.lastValidBlockHeight",
+    ".accepts[].extra.name",
+    ".accepts[].extra.recentBlockhash",
+    ".accepts[].extra.transactionVersions",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [
+    ".accepts[].extra.lastValidBlockHeight"
+   ],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://stabletravel.dev/api/flightaware/airports/KSFO/flights/departures",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.lastValidBlockHeight",
+    ".accepts[].extra.name",
+    ".accepts[].extra.recentBlockhash",
+    ".accepts[].extra.transactionVersions",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [
+    ".accepts[].extra.lastValidBlockHeight"
+   ],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://stabletravel.dev/api/flightaware/airports/KSFO/flights/scheduled-departures",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.lastValidBlockHeight",
+    ".accepts[].extra.name",
+    ".accepts[].extra.recentBlockhash",
+    ".accepts[].extra.transactionVersions",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [
+    ".accepts[].extra.lastValidBlockHeight"
+   ],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://stabletravel.dev/api/flightaware/airports/VCBI/flights/scheduled-arrivals",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.lastValidBlockHeight",
+    ".accepts[].extra.name",
+    ".accepts[].extra.recentBlockhash",
+    ".accepts[].extra.transactionVersions",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [
+    ".accepts[].extra.lastValidBlockHeight"
+   ],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://stabletravel.dev/api/flightaware/flights/AA1219",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.lastValidBlockHeight",
+    ".accepts[].extra.name",
+    ".accepts[].extra.recentBlockhash",
+    ".accepts[].extra.transactionVersions",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [
+    ".accepts[].extra.lastValidBlockHeight"
+   ],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://stabletravel.dev/api/flightaware/flights/AA2965",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.lastValidBlockHeight",
+    ".accepts[].extra.name",
+    ".accepts[].extra.recentBlockhash",
+    ".accepts[].extra.transactionVersions",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [
+    ".accepts[].extra.lastValidBlockHeight"
+   ],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://stabletravel.dev/api/flightaware/flights/AA521",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.lastValidBlockHeight",
+    ".accepts[].extra.name",
+    ".accepts[].extra.recentBlockhash",
+    ".accepts[].extra.transactionVersions",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [
+    ".accepts[].extra.lastValidBlockHeight"
+   ],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://stabletravel.dev/api/flightaware/flights/AAL100",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.lastValidBlockHeight",
+    ".accepts[].extra.name",
+    ".accepts[].extra.recentBlockhash",
+    ".accepts[].extra.transactionVersions",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [
+    ".accepts[].extra.lastValidBlockHeight"
+   ],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://stabletravel.dev/api/flightaware/flights/BA117",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.lastValidBlockHeight",
+    ".accepts[].extra.name",
+    ".accepts[].extra.recentBlockhash",
+    ".accepts[].extra.transactionVersions",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [
+    ".accepts[].extra.lastValidBlockHeight"
+   ],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://stabletravel.dev/api/flightaware/flights/DL691",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.lastValidBlockHeight",
+    ".accepts[].extra.name",
+    ".accepts[].extra.recentBlockhash",
+    ".accepts[].extra.transactionVersions",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [
+    ".accepts[].extra.lastValidBlockHeight"
+   ],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://stabletravel.dev/api/flightaware/flights/IBE6275",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.lastValidBlockHeight",
+    ".accepts[].extra.name",
+    ".accepts[].extra.recentBlockhash",
+    ".accepts[].extra.transactionVersions",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [
+    ".accepts[].extra.lastValidBlockHeight"
+   ],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://stabletravel.dev/api/flightaware/flights/UA1",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.lastValidBlockHeight",
+    ".accepts[].extra.name",
+    ".accepts[].extra.recentBlockhash",
+    ".accepts[].extra.transactionVersions",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [
+    ".accepts[].extra.lastValidBlockHeight"
+   ],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://stabletravel.dev/api/flightaware/flights/UAL123",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.lastValidBlockHeight",
+    ".accepts[].extra.name",
+    ".accepts[].extra.recentBlockhash",
+    ".accepts[].extra.transactionVersions",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [
+    ".accepts[].extra.lastValidBlockHeight"
+   ],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://stabletravel.dev/api/seats-aero/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.lastValidBlockHeight",
+    ".accepts[].extra.name",
+    ".accepts[].extra.recentBlockhash",
+    ".accepts[].extra.transactionVersions",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [
+    ".accepts[].extra.lastValidBlockHeight"
+   ],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://agent-arcade.use.x402atlas.com/gridlock/check",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.merchant",
+    ".accepts[].extra.name",
+    ".accepts[].extra.tier",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": [
+    ".extensions.bazaar.info.output.example.feedback.first_invalid_step",
+    ".extensions.bazaar.info.output.example.valid",
+    ".extensions.bazaar.schema.properties.output.properties.example.properties.feedback.properties.first_invalid_step",
+    ".extensions.bazaar.schema.properties.output.properties.example.properties.valid"
+   ]
+  },
+  {
+   "url": "https://biomedical-grants.use.x402atlas.com/recent",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.merchant",
+    ".accepts[].extra.name",
+    ".accepts[].extra.tier",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://bluesky.use.x402atlas.com/posts/details",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.merchant",
+    ".accepts[].extra.name",
+    ".accepts[].extra.tier",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": [
+    ".extensions.bazaar.info.output.example.post.author.verification.records[].valid"
+   ]
+  },
+  {
+   "url": "https://clinical-trials.use.x402atlas.com/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.merchant",
+    ".accepts[].extra.name",
+    ".accepts[].extra.tier",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://earthquakes.use.x402atlas.com/recent",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.merchant",
+    ".accepts[].extra.name",
+    ".accepts[].extra.tier",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://ebay.use.x402atlas.com/product",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.merchant",
+    ".accepts[].extra.name",
+    ".accepts[].extra.tier",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://facebook.use.x402atlas.com/profiles/posts",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.merchant",
+    ".accepts[].extra.name",
+    ".accepts[].extra.tier",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://facebook.use.x402atlas.com/videos/search",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.merchant",
+    ".accepts[].extra.name",
+    ".accepts[].extra.tier",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://fda-drugs.use.x402atlas.com/label",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.merchant",
+    ".accepts[].extra.name",
+    ".accepts[].extra.tier",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://flights.use.x402atlas.com/search/:departure/:arrival",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.merchant",
+    ".accepts[].extra.name",
+    ".accepts[].extra.tier",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://kwai.use.x402atlas.com/posts/details",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.merchant",
+    ".accepts[].extra.name",
+    ".accepts[].extra.tier",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://kwai.use.x402atlas.com/profiles/posts",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.merchant",
+    ".accepts[].extra.name",
+    ".accepts[].extra.tier",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://linkedin.use.x402atlas.com/posts/lookup",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.merchant",
+    ".accepts[].extra.name",
+    ".accepts[].extra.tier",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://linkedin.use.x402atlas.com/posts/transcript",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.merchant",
+    ".accepts[].extra.name",
+    ".accepts[].extra.tier",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://papers.use.x402atlas.com/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.merchant",
+    ".accepts[].extra.name",
+    ".accepts[].extra.tier",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://peru-macro.use.x402atlas.com/policy-rate/latest",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.merchant",
+    ".accepts[].extra.name",
+    ".accepts[].extra.tier",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://pinterest.use.x402atlas.com/pins/details",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.merchant",
+    ".accepts[].extra.name",
+    ".accepts[].extra.tier",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://polymarket.use.x402atlas.com/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.merchant",
+    ".accepts[].extra.name",
+    ".accepts[].extra.tier",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://space-weather.use.x402atlas.com/now",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.merchant",
+    ".accepts[].extra.name",
+    ".accepts[].extra.tier",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://threads.use.x402atlas.com/posts/details",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.merchant",
+    ".accepts[].extra.name",
+    ".accepts[].extra.tier",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  },
+  {
+   "url": "https://tiktok-ads.use.x402atlas.com/ads/search",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "accepts_keys": [
+    ".accepts",
+    ".accepts[].amount",
+    ".accepts[].asset",
+    ".accepts[].extra",
+    ".accepts[].extra.feePayer",
+    ".accepts[].extra.merchant",
+    ".accepts[].extra.name",
+    ".accepts[].extra.tier",
+    ".accepts[].extra.version",
+    ".accepts[].maxTimeoutSeconds",
+    ".accepts[].network",
+    ".accepts[].payTo",
+    ".accepts[].scheme"
+   ],
+   "time_like_in_accepts": [],
+   "time_like_outside": []
+  }
+ ]
+}
