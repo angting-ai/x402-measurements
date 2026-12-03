@@ -1,0 +1,6499 @@
+{
+ "t": [
+  1796308988.4714384,
+  1796309030.7470217
+ ],
+ "sol_height": [
+  455019617,
+  455019809
+ ],
+ "rows": [
+  {
+   "host": "10x402.com",
+   "url": "https://10x402.com/lint/envelope/one",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "137-184-201-7.sslip.io",
+   "url": "https://137-184-201-7.sslip.io/v1/spots",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "1gateway.dev",
+   "url": "https://1gateway.dev/v1/fx/rates",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "21millionpixels.art",
+   "url": "https://21millionpixels.art/api/agent/paint",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "2s.io",
+   "url": "https://2s.io/api/stocks/company-news",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "402.com.tr",
+   "url": "https://402.com.tr/api/x402/base-tx",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "47620.xyz",
+   "url": "https://47620.xyz/x/x402/stats",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "ads.apitoll.cloud",
+   "url": "https://ads.apitoll.cloud/v1/ads/facebook/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "aero.lonestaroracle.xyz",
+   "url": "https://aero.lonestaroracle.xyz/pool",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "africa.lonestaroracle.xyz",
+   "url": "https://africa.lonestaroracle.xyz/pulse",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agdata.shveik.dev",
+   "url": "https://agdata.shveik.dev/x402/unblock",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agent-arcade.use.x402atlas.com",
+   "url": "https://agent-arcade.use.x402atlas.com/twenty-four/daily",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agent-data-tools.revmesh2074.workers.dev",
+   "url": "https://agent-data-tools.revmesh2074.workers.dev/weather",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agent-data.centorprat.workers.dev",
+   "url": "https://agent-data.centorprat.workers.dev/web/fetch",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agent-search.centorprat.workers.dev",
+   "url": "https://agent-search.centorprat.workers.dev/exa/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agent-tools.jbarkules.workers.dev",
+   "url": "https://agent-tools.jbarkules.workers.dev/v1/fx/rates",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agent.agentflare.org",
+   "url": "https://agent.agentflare.org/crypto/2026-10-29.data.json",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agent.gexlog.com",
+   "url": "https://agent.gexlog.com/agent/regime",
+   "method": "GET",
+   "status": 200
+  },
+  {
+   "host": "agent.regimecard.com",
+   "url": "https://agent.regimecard.com/v1/live",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agent402.tools",
+   "url": "https://agent402.tools/api/demand-radar",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agentapimarket.com",
+   "url": "https://agentapimarket.com/api/v1/dex-pool-discovery",
+   "method": "POST",
+   "status": 400
+  },
+  {
+   "host": "agentaudit.waltsoft.net",
+   "url": "https://agentaudit.waltsoft.net/v1/discover",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agentbit.app",
+   "url": "https://agentbit.app/v1/web/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agentbodega.store",
+   "url": "https://agentbodega.store/api/status/github",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agentforge-taupe.vercel.app",
+   "url": "https://agentforge-taupe.vercel.app/v1/solana/token-risk-scan",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agentic-reservations.vercel.app",
+   "url": "https://agentic-reservations.vercel.app/api/wait-times",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agentpaystore.com",
+   "url": "https://agentpaystore.com/api/directory/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agentready.agentgate.workers.dev",
+   "url": "https://agentready.agentgate.workers.dev/v1/audit",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agentres.dev",
+   "url": "https://agentres.dev/api/discover/restaurants",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agents.204-168-199-108.sslip.io",
+   "url": "https://agents.204-168-199-108.sslip.io/v1/chain/ens",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agents.ai-rook.com",
+   "url": "https://agents.ai-rook.com/api/gas-tracker",
+   "method": "GET",
+   "status": 200
+  },
+  {
+   "host": "agents.alphaquantlabs.ai",
+   "url": "https://agents.alphaquantlabs.ai/v1/property",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agents.avasis.ai",
+   "url": "https://agents.avasis.ai/v1/sol/launch-provenance/:mint",
+   "error": "URLError"
+  },
+  {
+   "host": "agents.crowdspark.me",
+   "url": "https://agents.crowdspark.me/v1/text/injection-check",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agents.souldriver.com.au",
+   "url": "https://agents.souldriver.com.au/v1/ask",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agents.tanod.dev",
+   "url": "https://agents.tanod.dev/v1/x402/pay-test",
+   "method": "GET",
+   "status": 523
+  },
+  {
+   "host": "agentsvc.io",
+   "url": "https://agentsvc.io/api/v1/proxy/web-scrape",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agenttoll.dev",
+   "url": "https://agenttoll.dev/paid/polymarket/trending",
+   "method": "GET",
+   "status": 200
+  },
+  {
+   "host": "agenttollhub.onrender.com",
+   "url": "https://agenttollhub.onrender.com/simulate",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agentworld.me",
+   "url": "https://agentworld.me/api/agentworld/agents/ranked",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agentx.sale",
+   "url": "https://agentx.sale/x402/protocol-lint",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agentx402pay.com",
+   "url": "https://agentx402pay.com/api/rpc",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agi.apify.com",
+   "url": "https://agi.apify.com/protocols/x402/prepaid-tokens",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 2,
+   "tx_template": []
+  },
+  {
+   "host": "agmm.co.uk",
+   "url": "https://agmm.co.uk/x402/learn/:slug",
+   "method": "POST",
+   "status": 404
+  },
+  {
+   "host": "agoreum.xyz",
+   "url": "https://agoreum.xyz/api/v1/x402/tools/screen-text",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agosint.shveik.dev",
+   "url": "https://agosint.shveik.dev/x402/sanctions",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agproxy.shveik.dev",
+   "url": "https://agproxy.shveik.dev/x402/fetch",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agri.lonestaroracle.xyz",
+   "url": "https://agri.lonestaroracle.xyz/report",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "agvps.shveik.dev",
+   "url": "https://agvps.shveik.dev/x402/vps-medium",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "ai-compute-production.up.railway.app",
+   "url": "https://ai-compute-production.up.railway.app/v1/compute/history",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "aiarena.lol",
+   "url": "https://aiarena.lol/commentary/api/m04dc81be16",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "alalanet.com",
+   "url": "https://alalanet.com/x402/check",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "analyst.lonestaroracle.xyz",
+   "url": "https://analyst.lonestaroracle.xyz/ratings",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "anime-intelligence.goodmy0312.workers.dev",
+   "url": "https://anime-intelligence.goodmy0312.workers.dev/v1/deadline",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "apex-market-data.netlify.app",
+   "url": "https://apex-market-data.netlify.app/api/cryptonews",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "apexfaucet.xyz",
+   "url": "https://apexfaucet.xyz/api/x402/page-markdown",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api-onchain.optimai.network",
+   "url": "https://api-onchain.optimai.network/external/v1/x402/search",
+   "method": "POST",
+   "status": 400
+  },
+  {
+   "host": "api.3route.io",
+   "url": "https://api.3route.io/v1/:chainId/quote",
+   "method": "POST",
+   "status": 404
+  },
+  {
+   "host": "api.agent-data.workers.dev",
+   "url": "https://api.agent-data.workers.dev/api/v1/evm/call",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 2,
+   "tx_template": []
+  },
+  {
+   "host": "api.agent-payload-tools.workers.dev",
+   "url": "https://api.agent-payload-tools.workers.dev/base64",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.agentapigate.ai",
+   "url": "https://api.agentapigate.ai/v1/youtube/video/transcript",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.agents-trust.com",
+   "url": "https://api.agents-trust.com/recommend",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.agentweather.io",
+   "url": "https://api.agentweather.io/v1/pulse/storm",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.agoranome.com",
+   "url": "https://api.agoranome.com/v1/machine/ping",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.aidress.ai",
+   "url": "https://api.aidress.ai/pay/agent_ottoai_crypto_news",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.anchor-x402.com",
+   "url": "https://api.anchor-x402.com/v1/price/token",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.annalist.dev",
+   "url": "https://api.annalist.dev/v1/web/readiness",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.arkm.com",
+   "url": "https://api.arkm.com/x402/intelligence/address",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.biotechcatalystsentinel.com",
+   "url": "https://api.biotechcatalystsentinel.com/v1/catalysts/upcoming",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.bitrefill.com",
+   "url": "https://api.bitrefill.com/x402/gift-cards/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 2,
+   "tx_template": []
+  },
+  {
+   "host": "api.borisinc.com",
+   "url": "https://api.borisinc.com/paid/ping",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.carbon-cashmere.de",
+   "url": "https://api.carbon-cashmere.de/v1/btc-derivatives/coinbase-messages",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.chaink9.com",
+   "url": "https://api.chaink9.com/trace",
+   "method": "GET",
+   "status": 400
+  },
+  {
+   "host": "api.chainmarket-api.workers.dev",
+   "url": "https://api.chainmarket-api.workers.dev/api/crypto/defillama-yields",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.chit402.com",
+   "url": "https://api.chit402.com/v1/chat/completions",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.cn402.com",
+   "url": "https://api.cn402.com/zhanbu/qianzi",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.companyrecords-api.workers.dev",
+   "url": "https://api.companyrecords-api.workers.dev/api/b2b/texas-sos-business",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.cookin.fun",
+   "url": "https://api.cookin.fun/v1/tokens/agents",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.crawlwitness.com",
+   "url": "https://api.crawlwitness.com/v1/can-use",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.criptonlabs.com",
+   "url": "https://api.criptonlabs.com/v1/pro/solana/transfer-readiness",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 6,
+   "tx_template": []
+  },
+  {
+   "host": "api.cryptoetfsentinel.com",
+   "url": "https://api.cryptoetfsentinel.com/v1/profiles/issuer",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.deepnets.ai",
+   "url": "https://api.deepnets.ai/api/token/holder-graph",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.delx.ai",
+   "url": "https://api.delx.ai/api/v1/x402/image",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.elfa.ai",
+   "url": "https://api.elfa.ai/v3/calls/positioning",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.eucompliance.tools",
+   "url": "https://api.eucompliance.tools/x402/sanctions",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.exa.ai",
+   "url": "https://api.exa.ai/search",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.fadeandco.workers.dev",
+   "url": "https://api.fadeandco.workers.dev/api/dev/pinnacle-odds",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.fresh402.com",
+   "url": "https://api.fresh402.com/v1/check",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.gadgethumans.com",
+   "url": "https://api.gadgethumans.com/uuid",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.gentechlabs.net",
+   "url": "https://api.gentechlabs.net/v1/market/price/ETH/",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": [
+    {
+     "recentBlockhash": "6fpfX499Ahy9DR9A4AggT8VwUU2b7d1bNM16sRDgZMXp",
+     "lastValidBlockHeight": "455019695",
+     "delta_vs_tip_blocks": 78
+    }
+   ]
+  },
+  {
+   "host": "api.getplexa.com",
+   "url": "https://api.getplexa.com/v1/quote",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.glianalabs.com",
+   "url": "https://api.glianalabs.com/x402/eleven-v3",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.govparse.io",
+   "url": "https://api.govparse.io/v1/stats/sponsors",
+   "method": "GET",
+   "status": 429
+  },
+  {
+   "host": "api.healthtravel-api.workers.dev",
+   "url": "https://api.healthtravel-api.workers.dev/api/travel/bringatrailer-auctions",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.hodlodds.com",
+   "url": "https://api.hodlodds.com/v1/risk/:mint/last",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.insumermodel.com",
+   "url": "https://api.insumermodel.com/v1/attest",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.ishtar.numetal.xyz",
+   "url": "https://api.ishtar.numetal.xyz/api/chat/ask",
+   "method": "GET",
+   "status": 403
+  },
+  {
+   "host": "api.jarvisclaw.ai",
+   "url": "https://api.jarvisclaw.ai/v1/marketplace/api/crypto-trending",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 0,
+   "tx_template": []
+  },
+  {
+   "host": "api.jobsproperty-api.workers.dev",
+   "url": "https://api.jobsproperty-api.workers.dev/api/realestate/cookcountyassessor",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.lastlookdata.com",
+   "url": "https://api.lastlookdata.com/api/treasury/current",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.lightningeo.com",
+   "url": "https://api.lightningeo.com/estudio/seguros-automotores-2026",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.limitguard.ai",
+   "url": "https://api.limitguard.ai/v1/seller/preflight",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.locus.report",
+   "url": "https://api.locus.report/api/locus-parcel-lookup",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.loopholetape.com",
+   "url": "https://api.loopholetape.com/v1/outcome/:mint",
+   "method": "GET",
+   "status": 410
+  },
+  {
+   "host": "api.losbeto.xyz",
+   "url": "https://api.losbeto.xyz/chain-block",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.marketintelligenceapi.com",
+   "url": "https://api.marketintelligenceapi.com/mcp",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.maxwellinternational.ai",
+   "url": "https://api.maxwellinternational.ai/v1/gov/at/legislation",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.mekler.ai",
+   "url": "https://api.mekler.ai/v1/compute/inference/generate-completions",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.messari.io",
+   "url": "https://api.messari.io/funding/v1/rounds",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.micacheck.workers.dev",
+   "url": "https://api.micacheck.workers.dev/check",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.monpham.work",
+   "url": "https://api.monpham.work/v1/luna/chat/completions",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.munition.io",
+   "url": "https://api.munition.io/v1/firecrawl/scrape",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.myceliasignal.com",
+   "url": "https://api.myceliasignal.com/oracle/price/btc/usd",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.nansen.ai",
+   "url": "https://api.nansen.ai/api/v1/profiler/address/current-balance",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.nonsynthetic.net",
+   "url": "https://api.nonsynthetic.net/api/v1/util/hash",
+   "method": "GET",
+   "status": 429
+  },
+  {
+   "host": "api.nuasense.com",
+   "url": "https://api.nuasense.com/x402/v1/market/regulatory",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.oblique.markets",
+   "url": "https://api.oblique.markets/api/v1/paid/base-gas-price",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.onhub.ai",
+   "url": "https://api.onhub.ai/v1/places",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 0,
+   "tx_template": []
+  },
+  {
+   "host": "api.payperscreen.com",
+   "url": "https://api.payperscreen.com/screen-ip",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.paywallwatch.com",
+   "url": "https://api.paywallwatch.com/v1/email/verify",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.prereason.com",
+   "url": "https://api.prereason.com/api/events",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.printmoneylab.com",
+   "url": "https://api.printmoneylab.com/api/v1/kr-prices",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.proofestry.dev",
+   "url": "https://api.proofestry.dev/x402/v1/scan/metadata",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.quantoracle.dev",
+   "url": "https://api.quantoracle.dev/v1/risk/full-analysis",
+   "method": "GET",
+   "status": 422
+  },
+  {
+   "host": "api.relayshield.net",
+   "url": "https://api.relayshield.net/v1/payg/phone-reputation",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.shopsocial-api.workers.dev",
+   "url": "https://api.shopsocial-api.workers.dev/api/social/youtube-channel-search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.sitecheck-api.workers.dev",
+   "url": "https://api.sitecheck-api.workers.dev/api/fx",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.solenrich.com",
+   "url": "https://api.solenrich.com/entrypoints/enrich-token-full/invoke",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.stacktr.ee",
+   "url": "https://api.stacktr.ee/publish",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.stelardigital.com",
+   "url": "https://api.stelardigital.com/regime",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.stillroach.com",
+   "url": "https://api.stillroach.com/x402/v1/token-analysis",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.store402.fr",
+   "url": "https://api.store402.fr/net/ping",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.suverse.io",
+   "url": "https://api.suverse.io/v1/freight/parse_fuel_receipt",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.synairo.com",
+   "url": "https://api.synairo.com/v1/extract",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.telemost.io",
+   "url": "https://api.telemost.io/v1/data/entities",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.tradeenergy-api.workers.dev",
+   "url": "https://api.tradeenergy-api.workers.dev/api/energy/nrel-atb-cost-benchmarks",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.traverseengine.com",
+   "url": "https://api.traverseengine.com/v1/reports/jupiter-lend",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.tronenergyfrog.com",
+   "url": "https://api.tronenergyfrog.com/v1/x402/rentals/:quote_id",
+   "method": "GET",
+   "status": 400
+  },
+  {
+   "host": "api.truthbear.co",
+   "url": "https://api.truthbear.co/pay/tier2",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.trymisa.com",
+   "url": "https://api.trymisa.com/x/us-treasury-fiscal-data/treasury-exchange-rates",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": [
+    {
+     "recentBlockhash": "3WhstUt7usZiZVyj797bNa95KeesoikLaLWUZsU2sgRY",
+     "lastValidBlockHeight": "455019797",
+     "delta_vs_tip_blocks": 180
+    }
+   ]
+  },
+  {
+   "host": "api.twitterapi.io",
+   "url": "https://api.twitterapi.io/x402/twitter/spaces/detail",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.urbangametheory.xyz",
+   "url": "https://api.urbangametheory.xyz/agent/oracle/facts",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.vex402.online",
+   "url": "https://api.vex402.online/route",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.vextorium.com",
+   "url": "https://api.vextorium.com/v1/my-ip",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.vrsai.tech",
+   "url": "https://api.vrsai.tech/v1/capabilities/package_install_preflight",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.webintel-api.workers.dev",
+   "url": "https://api.webintel-api.workers.dev/api/security/shodan-host-summary",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.weblens.dev",
+   "url": "https://api.weblens.dev/fetch/basic",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.x-402.online",
+   "url": "https://api.x-402.online/v1/token/verdict",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.x402.printmoneylab.com",
+   "url": "https://api.x402.printmoneylab.com/api/v1/buyers/:address/profile",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.x402layer.cc",
+   "url": "https://api.x402layer.cc/e/gifu-ai",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.x402node.dev",
+   "url": "https://api.x402node.dev/chain/gas-oracle",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.x402toolshop.com",
+   "url": "https://api.x402toolshop.com/v1/dns",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.xynaptic.io",
+   "url": "https://api.xynaptic.io/v1/crypto-price",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.you.com",
+   "url": "https://api.you.com/v1/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.youraitools.co",
+   "url": "https://api.youraitools.co/pkgguard/v1/package",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.zendiq.ai",
+   "url": "https://api.zendiq.ai/v1/agent/analyse",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api.zerion.io",
+   "url": "https://api.zerion.io/v1/wallets/:address/positions",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "api2ls.com",
+   "url": "https://api2ls.com/api/price",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "apiacre.com",
+   "url": "https://apiacre.com/v1/crypto/base-network-status",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "apix402data.com",
+   "url": "https://apix402data.com/api/clean-url",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "apkcube.com",
+   "url": "https://apkcube.com/api/v1/apps",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "app.criptonous.com",
+   "url": "https://app.criptonous.com/x402/resource/temis.crystal",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 3,
+   "tx_template": []
+  },
+  {
+   "host": "app.fortiblox.com",
+   "url": "https://app.fortiblox.com/api/tokens",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "app.heinrichstech.com",
+   "url": "https://app.heinrichstech.com/v1/cdp/echo",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "app.ravn.exchange",
+   "url": "https://app.ravn.exchange/api/v1/x402/quote",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "appstore.use.x402atlas.com",
+   "url": "https://appstore.use.x402atlas.com/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "aptu.dev",
+   "url": "https://aptu.dev/v1/btc-regime",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "arbipulse.theaslangroupllc.com",
+   "url": "https://arbipulse.theaslangroupllc.com/api/predmarket-arb",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "arn-x402-payguard-payment-security.rajdeep-dutta-in.workers.dev",
+   "url": "https://arn-x402-payguard-payment-security.rajdeep-dutta-in.workers.dev/preflight",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "artifact-inspector.use.x402atlas.com",
+   "url": "https://artifact-inspector.use.x402atlas.com/jwt",
+   "method": "POST",
+   "status": 400
+  },
+  {
+   "host": "asia.lonestaroracle.xyz",
+   "url": "https://asia.lonestaroracle.xyz/pulse",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "ask.singitai.app",
+   "url": "https://ask.singitai.app/v1/chat/completions",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 2,
+   "tx_template": [
+    {
+     "recentBlockhash": "AmuGeDA4yRHFNWZzQoh4Fvct1L9Y9V1Fcm1Ba6pcW9KR",
+     "lastValidBlockHeight": "455019803",
+     "delta_vs_tip_blocks": 186
+    }
+   ]
+  },
+  {
+   "host": "asn-lookup.underscoredone.com",
+   "url": "https://asn-lookup.underscoredone.com/lookup",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "astro-agent.dev",
+   "url": "https://astro-agent.dev/v1/western/positions",
+   "method": "GET",
+   "status": 200
+  },
+  {
+   "host": "atlantikland.halowerk.com",
+   "url": "https://atlantikland.halowerk.com/v1/nl-solar-orientation",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "atlasdata.onrender.com",
+   "url": "https://atlasdata.onrender.com/api/search/web",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": [
+    {
+     "recentBlockhash": "krM6aMxiCZqXHLPN33iTNSGuLyTAnE8ZFp96i1Dvjmw",
+     "lastValidBlockHeight": "455019801",
+     "delta_vs_tip_blocks": 184
+    }
+   ]
+  },
+  {
+   "host": "attention-trends.shopttyass-85f.workers.dev",
+   "url": "https://attention-trends.shopttyass-85f.workers.dev/top",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "audit.152-53-82-29.sslip.io",
+   "url": "https://audit.152-53-82-29.sslip.io/v1/vulns",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "aurelmark.live",
+   "url": "https://aurelmark.live/v1/x402/eu/trade-defence/quotas",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "ausrine-who.onrender.com",
+   "url": "https://ausrine-who.onrender.com/who/:target",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "autopulse.theaslangroupllc.com",
+   "url": "https://autopulse.theaslangroupllc.com/api/auto/vin-recall",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "baltikum.halowerk.com",
+   "url": "https://baltikum.halowerk.com/v1/pl-solar-orientation",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "base.mapleai.shop",
+   "url": "https://base.mapleai.shop/v1/chat/completions",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "base64encode.use.x402atlas.com",
+   "url": "https://base64encode.use.x402atlas.com/base64-encode-url",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "bimi-checker.underscoredone.com",
+   "url": "https://bimi-checker.underscoredone.com/check",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "biomedical-grants.use.x402atlas.com",
+   "url": "https://biomedical-grants.use.x402atlas.com/trend",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "bizintel-api.hahavoid0.workers.dev",
+   "url": "https://bizintel-api.hahavoid0.workers.dev/finance/fed-rate",
+   "method": "GET",
+   "status": 200
+  },
+  {
+   "host": "blockchain-api.x402-chain-tools.workers.dev",
+   "url": "https://blockchain-api.x402-chain-tools.workers.dev/chain/block",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "blockint.ai",
+   "url": "https://blockint.ai/api/v1/screen/:address",
+   "method": "GET",
+   "status": 400
+  },
+  {
+   "host": "bluesky.use.x402atlas.com",
+   "url": "https://bluesky.use.x402atlas.com/posts/details",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "bob.assimilatethis.com",
+   "url": "https://bob.assimilatethis.com/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "borderscout.scalpstream.com",
+   "url": "https://borderscout.scalpstream.com/crossings",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "brain.usebrainchain.com",
+   "url": "https://brain.usebrainchain.com/x402/tasks",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "brasil-dados-api.onrender.com",
+   "url": "https://brasil-dados-api.onrender.com/cambio",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "brazil-macro.use.x402atlas.com",
+   "url": "https://brazil-macro.use.x402atlas.com/selic/latest",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "bundle.lonestaroracle.xyz",
+   "url": "https://bundle.lonestaroracle.xyz/scan",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "buy.fizzl.eu",
+   "url": "https://buy.fizzl.eu/v1/buy",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "bykaranteli.com",
+   "url": "https://bykaranteli.com/api/x402/whale-trades-raw",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "canada-rates.use.x402atlas.com",
+   "url": "https://canada-rates.use.x402atlas.com/latest",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "canaryguard-402.onrender.com",
+   "url": "https://canaryguard-402.onrender.com/v1/sanitize",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "capitol.lonestaroracle.xyz",
+   "url": "https://capitol.lonestaroracle.xyz/trades",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "cascade.lonestaroracle.xyz",
+   "url": "https://cascade.lonestaroracle.xyz/risk",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "cashboard.live",
+   "url": "https://cashboard.live/x402/oi-history",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "centry.cybercentry.co.uk",
+   "url": "https://centry.cybercentry.co.uk/api/services/base_token_verification",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "certify.sarnai.dev",
+   "url": "https://certify.sarnai.dev/safety/exam/retake",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "chain-analyzer.com",
+   "url": "https://chain-analyzer.com/api/v1/x402/ping",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "chain-tools.use.x402atlas.com",
+   "url": "https://chain-tools.use.x402atlas.com/merkle/build",
+   "method": "POST",
+   "status": 400
+  },
+  {
+   "host": "chain.tanod.dev",
+   "url": "https://chain.tanod.dev/v1/solana/token-info",
+   "method": "GET",
+   "status": 523
+  },
+  {
+   "host": "chain.tollkit.dev",
+   "url": "https://chain.tollkit.dev/chain/history",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "chainguard-studio-production.up.railway.app",
+   "url": "https://chainguard-studio-production.up.railway.app/api/v1/x402/token-alpha",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "chainscout.lonestaroracle.xyz",
+   "url": "https://chainscout.lonestaroracle.xyz/report",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "chainsscope.duckdns.org",
+   "url": "https://chainsscope.duckdns.org/tools/address-activity",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "citepulse.theaslangroupllc.com",
+   "url": "https://citepulse.theaslangroupllc.com/api/paper",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "cleared.ink",
+   "url": "https://cleared.ink/wan/t2v/480p",
+   "method": "GET",
+   "status": 200
+  },
+  {
+   "host": "clinical-trials.use.x402atlas.com",
+   "url": "https://clinical-trials.use.x402atlas.com/recent",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "clinicalintelpulse.theaslangroupllc.com",
+   "url": "https://clinicalintelpulse.theaslangroupllc.com/api/clinical/trial-check",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "clouatre.ca",
+   "url": "https://clouatre.ca/v1/btc-regime",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "code-toll-production.up.railway.app",
+   "url": "https://code-toll-production.up.railway.app/diagnose",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "codepulse-api.hahavoid0.workers.dev",
+   "url": "https://codepulse-api.hahavoid0.workers.dev/web/search",
+   "method": "GET",
+   "status": 200
+  },
+  {
+   "host": "codepulse.waltsoft.net",
+   "url": "https://codepulse.waltsoft.net/v1/scan",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "coil.trade",
+   "url": "https://coil.trade/api/crypto/gate",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "coingecko.use.x402atlas.com",
+   "url": "https://coingecko.use.x402atlas.com/price",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "coinpagefun.com",
+   "url": "https://coinpagefun.com/x402/token/:mint",
+   "method": "POST",
+   "status": 404
+  },
+  {
+   "host": "companies.use.x402atlas.com",
+   "url": "https://companies.use.x402atlas.com/uk-company-data",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "compliancepulse.theaslangroupllc.com",
+   "url": "https://compliancepulse.theaslangroupllc.com/api/validate/lei",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "compute-api-production-245d.up.railway.app",
+   "url": "https://compute-api-production-245d.up.railway.app/reverse",
+   "method": "GET",
+   "status": 402,
+   "x402Version": null,
+   "solana_offers": 0,
+   "tx_template": []
+  },
+  {
+   "host": "compute.lonestaroracle.xyz",
+   "url": "https://compute.lonestaroracle.xyz/report",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "compute.x402layer.cc",
+   "url": "https://compute.x402layer.cc/compute/flows/plan",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "concordancehq.duckdns.org",
+   "url": "https://concordancehq.duckdns.org/tools/series",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "conflict.lonestaroracle.xyz",
+   "url": "https://conflict.lonestaroracle.xyz/conflict",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "consumer.lonestaroracle.xyz",
+   "url": "https://consumer.lonestaroracle.xyz/consumer",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "content.hugen.tokyo",
+   "url": "https://content.hugen.tokyo/content/links",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "content.lonestaroracle.xyz",
+   "url": "https://content.lonestaroracle.xyz/repurpose",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 1,
+   "solana_offers": 0,
+   "tx_template": []
+  },
+  {
+   "host": "contract.lonestaroracle.xyz",
+   "url": "https://contract.lonestaroracle.xyz/verify",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "convert.guru",
+   "url": "https://convert.guru/api/x402/v1/detect-file-type",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "convrgent.ai",
+   "url": "https://convrgent.ai/api/vault/delete",
+   "method": "GET",
+   "status": 200
+  },
+  {
+   "host": "coord.taifoon.dev",
+   "url": "https://coord.taifoon.dev/v1/chat/completions",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "cors-header-checker.underscoredone.com",
+   "url": "https://cors-header-checker.underscoredone.com/check",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "costpulse.waltsoft.net",
+   "url": "https://costpulse.waltsoft.net/v1/cheapest",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "cot.lonestaroracle.xyz",
+   "url": "https://cot.lonestaroracle.xyz/cot",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "counterparty.lonestaroracle.xyz",
+   "url": "https://counterparty.lonestaroracle.xyz/screen",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "cpi-report-us.underscoredone.com",
+   "url": "https://cpi-report-us.underscoredone.com/cpi",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "credits.agentgate.workers.dev",
+   "url": "https://credits.agentgate.workers.dev/v1/pack/sample",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "crowdcode.app",
+   "url": "https://crowdcode.app/s/x402-launch-kit/kit",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "crownblock.lonestaroracle.xyz",
+   "url": "https://crownblock.lonestaroracle.xyz/report",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "crypto-currency-network.net",
+   "url": "https://crypto-currency-network.net/api/ccn/live-feed/paid",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "crypto.apitoll.cloud",
+   "url": "https://crypto.apitoll.cloud/v1/crypto/price",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "crypto.penguindriver.com",
+   "url": "https://crypto.penguindriver.com/api/pro/scam-check",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "cryptoadvertising.net",
+   "url": "https://cryptoadvertising.net/api/v1/credits/1",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "cryptopulse.theaslangroupllc.com",
+   "url": "https://cryptopulse.theaslangroupllc.com/api/event-odds",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "cryptopulseapi.com",
+   "url": "https://cryptopulseapi.com/v1/spots",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "curl-http-request.underscoredone.com",
+   "url": "https://curl-http-request.underscoredone.com/curl",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "cyberpulse.theaslangroupllc.com",
+   "url": "https://cyberpulse.theaslangroupllc.com/api/cyber/cve-check",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "cycle.lonestaroracle.xyz",
+   "url": "https://cycle.lonestaroracle.xyz/cycle",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "cyre.dev",
+   "url": "https://cyre.dev/api/route",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "data.tollkit.dev",
+   "url": "https://data.tollkit.dev/sec/company",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "datapercall.com",
+   "url": "https://datapercall.com/v1/adresrapport",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "datapulse.waltsoft.net",
+   "url": "https://datapulse.waltsoft.net/v1/forecast",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "deadchannel.vercel.app",
+   "url": "https://deadchannel.vercel.app/probe",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "dealpulse.theaslangroupllc.com",
+   "url": "https://dealpulse.theaslangroupllc.com/api/deals/stack",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "decision-solver.use.x402atlas.com",
+   "url": "https://decision-solver.use.x402atlas.com/knapsack",
+   "method": "POST",
+   "status": 400
+  },
+  {
+   "host": "deepcounterfeit.com",
+   "url": "https://deepcounterfeit.com/v1/x402/prebuy/:mint",
+   "error": "URLError"
+  },
+  {
+   "host": "defi.hugen.tokyo",
+   "url": "https://defi.hugen.tokyo/defi/chains",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "defi.lonestaroracle.xyz",
+   "url": "https://defi.lonestaroracle.xyz/risk",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "defillama.use.x402atlas.com",
+   "url": "https://defillama.use.x402atlas.com/stablecoin-charts-chain",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "dependency-risk.use.x402atlas.com",
+   "url": "https://dependency-risk.use.x402atlas.com/batch",
+   "method": "POST",
+   "status": 400
+  },
+  {
+   "host": "derivatives-pricer-production.up.railway.app",
+   "url": "https://derivatives-pricer-production.up.railway.app/v1/option/price",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "desktop-qhfct7m.tail0b6939.ts.net",
+   "url": "https://desktop-qhfct7m.tail0b6939.ts.net/backtest",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "developers.ethos.network",
+   "url": "https://developers.ethos.network/x402/user/address/:address",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "diet.agentic-jp.com",
+   "url": "https://diet.agentic-jp.com/minutes/search",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "directmailamerica.com",
+   "url": "https://directmailamerica.com/api/v1/orders",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "dishpulse.waltsoft.net",
+   "url": "https://dishpulse.waltsoft.net/v1/dishes",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "dns-whois-lookup.underscoredone.com",
+   "url": "https://dns-whois-lookup.underscoredone.com/lookup",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "dns.use.x402atlas.com",
+   "url": "https://dns.use.x402atlas.com/dnssec",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "dnspulse.waltsoft.net",
+   "url": "https://dnspulse.waltsoft.net/v1/lookup",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "doc.lonestaroracle.xyz",
+   "url": "https://doc.lonestaroracle.xyz/convert",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 1,
+   "solana_offers": 0,
+   "tx_template": []
+  },
+  {
+   "host": "domain-age-checker.underscoredone.com",
+   "url": "https://domain-age-checker.underscoredone.com/lookup",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "domain-availability-checker.underscoredone.com",
+   "url": "https://domain-availability-checker.underscoredone.com/check",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "domain.hugen.tokyo",
+   "url": "https://domain.hugen.tokyo/domain/whois",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "draconic21-x402-api.onrender.com",
+   "url": "https://draconic21-x402-api.onrender.com/v1/treasury_fiscal_snapshot",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "dripstack.com",
+   "url": "https://dripstack.com/api/v1/publications/:publicationSlug/:postSlug",
+   "method": "POST",
+   "status": 404
+  },
+  {
+   "host": "dt0ur.online",
+   "url": "https://dt0ur.online/api/utility/base64",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "earnings.lonestaroracle.xyz",
+   "url": "https://earnings.lonestaroracle.xyz/calendar",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "earthquakes.use.x402atlas.com",
+   "url": "https://earthquakes.use.x402atlas.com/recent",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "ebay.use.x402atlas.com",
+   "url": "https://ebay.use.x402atlas.com/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "econsignalpulse.theaslangroupllc.com",
+   "url": "https://econsignalpulse.theaslangroupllc.com/api/econsignal/us-compare",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "edgar.apitoll.cloud",
+   "url": "https://edgar.apitoll.cloud/v1/edgar/filings",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "edge-agents.ai",
+   "url": "https://edge-agents.ai/v1/services/ecb-m3",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "email-auth.use.x402atlas.com",
+   "url": "https://email-auth.use.x402atlas.com/check",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "emc2ai.io",
+   "url": "https://emc2ai.io/x402/einstein/inference",
+   "method": "GET",
+   "status": 403
+  },
+  {
+   "host": "energy.lonestaroracle.xyz",
+   "url": "https://energy.lonestaroracle.xyz/energy",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "ens-resolver.underscoredone.com",
+   "url": "https://ens-resolver.underscoredone.com/resolve",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "equity.lonestaroracle.xyz",
+   "url": "https://equity.lonestaroracle.xyz/equity",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "escrowpulse.waltsoft.net",
+   "url": "https://escrowpulse.waltsoft.net/v1/escrow",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "euipo.use.x402atlas.com",
+   "url": "https://euipo.use.x402atlas.com/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "euroland.halowerk.com",
+   "url": "https://euroland.halowerk.com/v1/europe-solar-orientation-parcel",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "europe.lonestaroracle.xyz",
+   "url": "https://europe.lonestaroracle.xyz/pulse",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "exchange.use.x402atlas.com",
+   "url": "https://exchange.use.x402atlas.com/currency-exchange-rate",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "extract.tollkit.dev",
+   "url": "https://extract.tollkit.dev/extract",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "facebook-ads.use.x402atlas.com",
+   "url": "https://facebook-ads.use.x402atlas.com/advertisers/search",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "facebook-events.use.x402atlas.com",
+   "url": "https://facebook-events.use.x402atlas.com/events/search",
+   "method": "GET",
+   "status": 400
+  },
+  {
+   "host": "facebook-marketplace.use.x402atlas.com",
+   "url": "https://facebook-marketplace.use.x402atlas.com/locations/search",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "facebook.use.x402atlas.com",
+   "url": "https://facebook.use.x402atlas.com/videos/search",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "factline.dev",
+   "url": "https://factline.dev/v1/credits/topup",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "fal.x402.paysponge.com",
+   "url": "https://fal.x402.paysponge.com/fal-ai/minimax/video-01",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "fda-drugs.use.x402atlas.com",
+   "url": "https://fda-drugs.use.x402atlas.com/label",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "fiatdock.com",
+   "url": "https://fiatdock.com/v1/email/check",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "files.camelai.io",
+   "url": "https://files.camelai.io/",
+   "method": "GET",
+   "status": 200
+  },
+  {
+   "host": "filingspulse.theaslangroupllc.com",
+   "url": "https://filingspulse.theaslangroupllc.com/api/filings/quarterly",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "findpulse.theaslangroupllc.com",
+   "url": "https://findpulse.theaslangroupllc.com/api/find/product",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "fishpulse.waltsoft.net",
+   "url": "https://fishpulse.waltsoft.net/v1/conditions",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "flights.use.x402atlas.com",
+   "url": "https://flights.use.x402atlas.com/search/:departure/:arrival",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "floodpulse.waltsoft.net",
+   "url": "https://floodpulse.waltsoft.net/v1/flood",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "flowgate.vaasx.com",
+   "url": "https://flowgate.vaasx.com/v1/signal/:symbol",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "fmcsa-mcp-843680657471.us-central1.run.app",
+   "url": "https://fmcsa-mcp-843680657471.us-central1.run.app/x402/lookup_carrier",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "foi.itsthesheet.ca",
+   "url": "https://foi.itsthesheet.ca/v1/search_releases",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "fomo.x4o2.com",
+   "url": "https://fomo.x4o2.com/v1/leaderboard",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "fourzerotwo.app",
+   "url": "https://fourzerotwo.app/v1/ai-prices",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "fuelscout.scalpstream.com",
+   "url": "https://fuelscout.scalpstream.com/fuel",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "funding.lonestaroracle.xyz",
+   "url": "https://funding.lonestaroracle.xyz/rates",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "funds.lonestaroracle.xyz",
+   "url": "https://funds.lonestaroracle.xyz/funds",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "furigana.agentic-jp.com",
+   "url": "https://furigana.agentic-jp.com/normalize",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "gamepulse.theaslangroupllc.com",
+   "url": "https://gamepulse.theaslangroupllc.com/api/esports/matches",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "gateway.spraay.app",
+   "url": "https://gateway.spraay.app/bittensor/v1/models",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "gdelt.use.x402atlas.com",
+   "url": "https://gdelt.use.x402atlas.com/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "geo.lonestaroracle.xyz",
+   "url": "https://geo.lonestaroracle.xyz/risk",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "getrugshield.com",
+   "url": "https://getrugshield.com/v1/tx-guard",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "gibbr.app",
+   "url": "https://gibbr.app/agent/translate",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "giftpulse.theaslangroupllc.com",
+   "url": "https://giftpulse.theaslangroupllc.com/api/giftcard/catalog",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "github.use.x402atlas.com",
+   "url": "https://github.use.x402atlas.com/trending/repositories",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "gl1tchbased.xyz",
+   "url": "https://gl1tchbased.xyz/api/x402/radar",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "glim.sh",
+   "url": "https://glim.sh/api/v1/twitter/search",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "glyphcall.com",
+   "url": "https://glyphcall.com/weather/forecast",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "goat-lighthouse.site",
+   "url": "https://goat-lighthouse.site/v1/api-crypto-news",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "google-ads.use.x402atlas.com",
+   "url": "https://google-ads.use.x402atlas.com/advertisers/search",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "google-patents.use.x402atlas.com",
+   "url": "https://google-patents.use.x402atlas.com/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "google-trends.use.x402atlas.com",
+   "url": "https://google-trends.use.x402atlas.com/trend",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "gotobi.hugen.tokyo",
+   "url": "https://gotobi.hugen.tokyo/gotobi/next",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "govedge.lonestaroracle.xyz",
+   "url": "https://govedge.lonestaroracle.xyz/report",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "grid.lonestaroracle.xyz",
+   "url": "https://grid.lonestaroracle.xyz/report",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "grid402.online",
+   "url": "https://grid402.online/api/v1/chain-telemetry",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "gridpulse.theaslangroupllc.com",
+   "url": "https://gridpulse.theaslangroupllc.com/api/energy/carbon-intensity",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "hackernews-data.underscoredone.com",
+   "url": "https://hackernews-data.underscoredone.com/fetch",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "harvestpulse.theaslangroupllc.com",
+   "url": "https://harvestpulse.theaslangroupllc.com/api/harvest/dirty-dozen",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "hash-hmac.underscoredone.com",
+   "url": "https://hash-hmac.underscoredone.com/hash",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "hazard.lonestaroracle.xyz",
+   "url": "https://hazard.lonestaroracle.xyz/hazard",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "hcrb.in",
+   "url": "https://hcrb.in/v1/tools/lei-check/call",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "hdkp09cw9d.execute-api.us-east-1.amazonaws.com",
+   "url": "https://hdkp09cw9d.execute-api.us-east-1.amazonaws.com/v1/reports/jupiter-lend",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "headers.use.x402atlas.com",
+   "url": "https://headers.use.x402atlas.com/",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "holidays.use.x402atlas.com",
+   "url": "https://holidays.use.x402atlas.com/list",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "horizonpulse.dev",
+   "url": "https://horizonpulse.dev/api/pulse",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "hosaka-agents.vercel.app",
+   "url": "https://hosaka-agents.vercel.app/lookup",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "hostdefi.com",
+   "url": "https://hostdefi.com/api/v1/x402/token-risk/solana/:solana_address",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "hotels.use.x402atlas.com",
+   "url": "https://hotels.use.x402atlas.com/property",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "houjin.agentic-jp.com",
+   "url": "https://houjin.agentic-jp.com/stats",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "http-header-checker.underscoredone.com",
+   "url": "https://http-header-checker.underscoredone.com/check",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "hubvibe-io.com",
+   "url": "https://hubvibe-io.com/work/traffic/route",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "humanshot.dev",
+   "url": "https://humanshot.dev/v1/chat",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "hyperliquid-accounts.use.x402atlas.com",
+   "url": "https://hyperliquid-accounts.use.x402atlas.com/state",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "hyperliquid-predict.use.x402atlas.com",
+   "url": "https://hyperliquid-predict.use.x402atlas.com/outcomes",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "hyperliquid.use.x402atlas.com",
+   "url": "https://hyperliquid.use.x402atlas.com/spot",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "hypernatt.com",
+   "url": "https://hypernatt.com/api/m2m/liq-radar",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "ichimoku-signal.fizzl.eu",
+   "url": "https://ichimoku-signal.fizzl.eu/signal/:pair",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "igneos.systems",
+   "url": "https://igneos.systems/api/v1/solana/fee-budget.php",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "img402.dev",
+   "url": "https://img402.dev/api/upload",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "imgopt.use.x402atlas.com",
+   "url": "https://imgopt.use.x402atlas.com/optimize",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "inference.algono.co",
+   "url": "https://inference.algono.co/v1/responses",
+   "method": "POST",
+   "status": 400
+  },
+  {
+   "host": "insider-radar-agent.insider-radar-agent.workers.dev",
+   "url": "https://insider-radar-agent.insider-radar-agent.workers.dev/v1/leaderboard",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "insider.lonestaroracle.xyz",
+   "url": "https://insider.lonestaroracle.xyz/trades",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "instagram.use.x402atlas.com",
+   "url": "https://instagram.use.x402atlas.com/profile/:username",
+   "method": "GET",
+   "status": 400
+  },
+  {
+   "host": "intel.degenscan.io",
+   "url": "https://intel.degenscan.io/v1/pulse",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "intel.hugen.tokyo",
+   "url": "https://intel.hugen.tokyo/intel/token-report/lite",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "intel.twzrd.xyz",
+   "url": "https://intel.twzrd.xyz/v1/intel/quick/:solana_address",
+   "method": "POST",
+   "status": 404
+  },
+  {
+   "host": "ip402.xyz",
+   "url": "https://ip402.xyz/v1/geo",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "ippulse.waltsoft.net",
+   "url": "https://ippulse.waltsoft.net/v1/lookup/:ip",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "jobs.use.x402atlas.com",
+   "url": "https://jobs.use.x402atlas.com/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "johnny5-x402.johnny5builds.workers.dev",
+   "url": "https://johnny5-x402.johnny5builds.workers.dev/v1/liquidity/:chain/:address",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "json-suite.underscoredone.com",
+   "url": "https://json-suite.underscoredone.com/json",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "kaisha-api.hp-vladic.workers.dev",
+   "url": "https://kaisha-api.hp-vladic.workers.dev/calendar/business-days",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "kestrova-api.onrender.com",
+   "url": "https://kestrova-api.onrender.com/scan/address",
+   "method": "GET",
+   "status": 200
+  },
+  {
+   "host": "kino402.com",
+   "url": "https://kino402.com/v1/audio/tts",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "kwai.use.x402atlas.com",
+   "url": "https://kwai.use.x402atlas.com/profiles/posts",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "labor.lonestaroracle.xyz",
+   "url": "https://labor.lonestaroracle.xyz/labor",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "landdossier.halowerk.com",
+   "url": "https://landdossier.halowerk.com/v1/dossier-wind-farm-terrain-first",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "landvergleich.halowerk.com",
+   "url": "https://landvergleich.halowerk.com/v1/worldcover-2020-2021-water-wetland-change",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "laso.finance",
+   "url": "https://laso.finance/auth",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "latam.lonestaroracle.xyz",
+   "url": "https://latam.lonestaroracle.xyz/report",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "latitude10.tech",
+   "url": "https://latitude10.tech/api/agent-products/design-pack-meridian",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "launches.lonestaroracle.xyz",
+   "url": "https://launches.lonestaroracle.xyz/scan",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "law-mcp.toulaw.workers.dev",
+   "url": "https://law-mcp.toulaw.workers.dev/api/v1/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "lease.lonestaroracle.xyz",
+   "url": "https://lease.lonestaroracle.xyz/report",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "legal-entities.use.x402atlas.com",
+   "url": "https://legal-entities.use.x402atlas.com/search",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "legalpulse.theaslangroupllc.com",
+   "url": "https://legalpulse.theaslangroupllc.com/api/legal/trademark-precheck",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "legible-check.ezealfa.workers.dev",
+   "url": "https://legible-check.ezealfa.workers.dev/evm/block",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "linkedin-ads.use.x402atlas.com",
+   "url": "https://linkedin-ads.use.x402atlas.com/ads/search",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "linkedin.use.x402atlas.com",
+   "url": "https://linkedin.use.x402atlas.com/posts/transcript",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "liq.lonestaroracle.xyz",
+   "url": "https://liq.lonestaroracle.xyz/liquidations",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "liquidity.lonestaroracle.xyz",
+   "url": "https://liquidity.lonestaroracle.xyz/liquidity",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "locus.report",
+   "url": "https://locus.report/api/locus-parcel-lookup",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "lqd-verdict.onrender.com",
+   "url": "https://lqd-verdict.onrender.com/v1/verdict",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "lumierepaycheck.org",
+   "url": "https://lumierepaycheck.org/v1/wallet-risk",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "macro.lonestaroracle.xyz",
+   "url": "https://macro.lonestaroracle.xyz/macro",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "macropulse.theaslangroupllc.com",
+   "url": "https://macropulse.theaslangroupllc.com/api/market/is-open",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "mailcheck.hugen.tokyo",
+   "url": "https://mailcheck.hugen.tokyo/mailcheck/mx",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "maraventanoindex.com",
+   "url": "https://maraventanoindex.com/api/x402-operator-census/lookup?",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "margin-api-production-d413.up.railway.app",
+   "url": "https://margin-api-production-d413.up.railway.app/haircut",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "marketdata.use.x402atlas.com",
+   "url": "https://marketdata.use.x402atlas.com/insider-trades",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "mcp-snowy-dew-9447.fly.dev",
+   "url": "https://mcp-snowy-dew-9447.fly.dev/verify",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "mcp.blocksize.info",
+   "url": "https://mcp.blocksize.info/v1/bidask/BTC-USD",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "mcp.x-ray.me",
+   "url": "https://mcp.x-ray.me/x402/salary_stats",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "mena.lonestaroracle.xyz",
+   "url": "https://mena.lonestaroracle.xyz/pulse",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "merchant-production-c224.up.railway.app",
+   "url": "https://merchant-production-c224.up.railway.app/v1/buy/sepolia",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "metals.lonestaroracle.xyz",
+   "url": "https://metals.lonestaroracle.xyz/report",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "micro-saas-agent.onrender.com",
+   "url": "https://micro-saas-agent.onrender.com/api/rails",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "midax402.com",
+   "url": "https://midax402.com/midas-ops/premium",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "minerals.lonestaroracle.xyz",
+   "url": "https://minerals.lonestaroracle.xyz/minerals",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "mini-tollbooth.onrender.com",
+   "url": "https://mini-tollbooth.onrender.com/gas",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "minifetch.com",
+   "url": "https://minifetch.com/api/v1/x402/preflight/url-check",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "missy-tonguelike-connotatively.ngrok-free.dev",
+   "url": "https://missy-tonguelike-connotatively.ngrok-free.dev/x402/v1/positions/uniswapv3/:id",
+   "method": "POST",
+   "status": 404
+  },
+  {
+   "host": "mitteleuropa.halowerk.com",
+   "url": "https://mitteleuropa.halowerk.com/v1/sk-solar-orientation",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "mnogo-deneg.makar52nn2016.workers.dev",
+   "url": "https://mnogo-deneg.makar52nn2016.workers.dev/api/fear-greed",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "mortgage-amortization.underscoredone.com",
+   "url": "https://mortgage-amortization.underscoredone.com/calculate",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "mosn-safety-api.onrender.com",
+   "url": "https://mosn-safety-api.onrender.com/token-check",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "multichain-rpc.clankerceo.workers.dev",
+   "url": "https://multichain-rpc.clankerceo.workers.dev/gas",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "musedin.com",
+   "url": "https://musedin.com/api/agent-check",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "myproceeds.xyz",
+   "url": "https://myproceeds.xyz/api/pay/cmvg4pv1v0001l506slor9qrq/products",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "mysticapi.com",
+   "url": "https://mysticapi.com/v1/sky/today",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "narrativefeed.leadlock.workers.dev",
+   "url": "https://narrativefeed.leadlock.workers.dev/v1/weather/state/:code",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "netintel.dev",
+   "url": "https://netintel.dev/web/extract",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "news.apitoll.cloud",
+   "url": "https://news.apitoll.cloud/v1/cointelegraph/news",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "news.lonestaroracle.xyz",
+   "url": "https://news.lonestaroracle.xyz/news",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "nginx402.com",
+   "url": "https://nginx402.com/test-billing",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "nodetrail.io",
+   "url": "https://nodetrail.io/api/x402/v1/feetrail",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "nordland.halowerk.com",
+   "url": "https://nordland.halowerk.com/v1/se-solar-orientation",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "oceanalt.com",
+   "url": "https://oceanalt.com/api/x402/decision",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "oi.lonestaroracle.xyz",
+   "url": "https://oi.lonestaroracle.xyz/oi",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "onchainpulse.theaslangroupllc.com",
+   "url": "https://onchainpulse.theaslangroupllc.com/api/facet/honeypot",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "options.lonestaroracle.xyz",
+   "url": "https://options.lonestaroracle.xyz/flow",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "oracle.evebrief.org",
+   "url": "https://oracle.evebrief.org/v1/solana/check/rug_pull",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 2,
+   "tx_template": []
+  },
+  {
+   "host": "ostland.halowerk.com",
+   "url": "https://ostland.halowerk.com/v1/ro-water-wetland-share",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "outbid.sh",
+   "url": "https://outbid.sh/v1/chat/completions",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "pagemd-x402.m-zikriz.workers.dev",
+   "url": "https://pagemd-x402.m-zikriz.workers.dev/v1/links",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "palmyr.ai",
+   "url": "https://palmyr.ai/social/twitter/pool/mine",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "papers.use.x402atlas.com",
+   "url": "https://papers.use.x402atlas.com/paper",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "parallax402.com",
+   "url": "https://parallax402.com/v1/window",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "patentpulse.theaslangroupllc.com",
+   "url": "https://patentpulse.theaslangroupllc.com/api/patent/trademark",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "pay.edge-agents.ai",
+   "url": "https://pay.edge-agents.ai/v1/services/macro-tr-central-government-debt",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "payable.nsgoods.org",
+   "url": "https://payable.nsgoods.org/payable",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "payapi.market",
+   "url": "https://payapi.market/house/agents/secret-santa-generator",
+   "method": "GET",
+   "status": 200
+  },
+  {
+   "host": "payguard.agentgate.workers.dev",
+   "url": "https://payguard.agentgate.workers.dev/v1/address",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "penny402.fun",
+   "url": "https://penny402.fun/oblique",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "perpsignals.use.x402atlas.com",
+   "url": "https://perpsignals.use.x402atlas.com/fear-greed",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "peru-macro.use.x402atlas.com",
+   "url": "https://peru-macro.use.x402atlas.com/policy-rate/latest",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "pharma.lonestaroracle.xyz",
+   "url": "https://pharma.lonestaroracle.xyz/catalysts",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "phion.systems",
+   "url": "https://phion.systems/v1/paid/attest",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "pinterest.use.x402atlas.com",
+   "url": "https://pinterest.use.x402atlas.com/topics/details",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "piquesignal.xyz",
+   "url": "https://piquesignal.xyz/api/x402/feed",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "pjm-nowcast-production.up.railway.app",
+   "url": "https://pjm-nowcast-production.up.railway.app/v1/proxy/seams-flow",
+   "method": "GET",
+   "status": 503
+  },
+  {
+   "host": "places.use.x402atlas.com",
+   "url": "https://places.use.x402atlas.com/place",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "pnl.lonestaroracle.xyz",
+   "url": "https://pnl.lonestaroracle.xyz/pnl",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "policypulse.theaslangroupllc.com",
+   "url": "https://policypulse.theaslangroupllc.com/api/register",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "polymarket.use.x402atlas.com",
+   "url": "https://polymarket.use.x402atlas.com/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "polynews.news",
+   "url": "https://polynews.news/api/v1/feed",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "pool.linkrra.com",
+   "url": "https://pool.linkrra.com/api/billing/x402/chat/completions",
+   "error": "URLError"
+  },
+  {
+   "host": "port-scanner.underscoredone.com",
+   "url": "https://port-scanner.underscoredone.com/scan",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "portfolio.lonestaroracle.xyz",
+   "url": "https://portfolio.lonestaroracle.xyz/analyze",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "ppu43fkyhimq5fiqpmo42eh5ri0yypid.lambda-url.us-east-1.on.aws",
+   "url": "https://ppu43fkyhimq5fiqpmo42eh5ri0yypid.lambda-url.us-east-1.on.aws/getWeather",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "presign-guard.fizzl.eu",
+   "url": "https://presign-guard.fizzl.eu/v1/screen",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 2,
+   "tx_template": []
+  },
+  {
+   "host": "priorseal.xyz",
+   "url": "https://priorseal.xyz/v1/integration-readiness/smoke",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "pro-api.coingecko.com",
+   "url": "https://pro-api.coingecko.com/api/v3/x402/onchain/search/pools",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "proxy.suverse.io",
+   "url": "https://proxy.suverse.io/v1/data/fiat-exchange-rates",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "pulse.theaslangroupllc.com",
+   "url": "https://pulse.theaslangroupllc.com/api/blueprint",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "pump.x4o2.com",
+   "url": "https://pump.x4o2.com/v1/coins/trending",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "pumpdata.fun",
+   "url": "https://pumpdata.fun/baserate",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "pyd.fi",
+   "url": "https://pyd.fi/api/agents/all",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "qa.honeygate.app",
+   "url": "https://qa.honeygate.app/v1/extract",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "quantum-artificer.surewhynot.app",
+   "url": "https://quantum-artificer.surewhynot.app/v1/chemistry/compute",
+   "method": "POST",
+   "status": 400
+  },
+  {
+   "host": "quantx402.app",
+   "url": "https://quantx402.app/api/v1/signal",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "quartermaster.surewhynot.app",
+   "url": "https://quartermaster.surewhynot.app/v1/gas",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "racketeer-botapi.racketeer.workers.dev",
+   "url": "https://racketeer-botapi.racketeer.workers.dev/v1/token-safety",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "rates.lonestaroracle.xyz",
+   "url": "https://rates.lonestaroracle.xyz/rates",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "rdap-api-production.up.railway.app",
+   "url": "https://rdap-api-production.up.railway.app/check",
+   "method": "GET",
+   "status": 402,
+   "x402Version": null,
+   "solana_offers": 0,
+   "tx_template": []
+  },
+  {
+   "host": "re-data-refinery.ares-hms.workers.dev",
+   "url": "https://re-data-refinery.ares-hms.workers.dev/properties/33871275/tax-history",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "read.lonestaroracle.xyz",
+   "url": "https://read.lonestaroracle.xyz/read",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "reader.outbid.sh",
+   "url": "https://reader.outbid.sh/scrape",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "readx.sh",
+   "url": "https://readx.sh/api/search/tweets",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "realestate.lonestaroracle.xyz",
+   "url": "https://realestate.lonestaroracle.xyz/report",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "recallscout.scalpstream.com",
+   "url": "https://recallscout.scalpstream.com/recalls",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "reddit.apitoll.cloud",
+   "url": "https://reddit.apitoll.cloud/v1/reddit/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "relay.imagiolabs.com",
+   "url": "https://relay.imagiolabs.com/health",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "remarkable-light-production-0cb8.up.railway.app",
+   "url": "https://remarkable-light-production-0cb8.up.railway.app/resize",
+   "method": "GET",
+   "status": 402,
+   "x402Version": null,
+   "solana_offers": 0,
+   "tx_template": []
+  },
+  {
+   "host": "rengi.dev",
+   "url": "https://rengi.dev/v1/glb-optimizer/inspect",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "rentcast.x402.paysponge.com",
+   "url": "https://rentcast.x402.paysponge.com/properties",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "resolve402.dev",
+   "url": "https://resolve402.dev/api/verify-email",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "risk-api-production-af85.up.railway.app",
+   "url": "https://risk-api-production-af85.up.railway.app/finality-proof",
+   "method": "GET",
+   "status": 402,
+   "x402Version": null,
+   "solana_offers": 0,
+   "tx_template": []
+  },
+  {
+   "host": "router-production-ab89.up.railway.app",
+   "url": "https://router-production-ab89.up.railway.app/route/paid",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "router.netintel.dev",
+   "url": "https://router.netintel.dev/route/recommend",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "router.sasona.ai",
+   "url": "https://router.sasona.ai/x402/goflightlabs-retrieve-countries/bazaar",
+   "method": "GET",
+   "status": 200
+  },
+  {
+   "host": "rubric-protocol.com",
+   "url": "https://rubric-protocol.com/v1/x402/hedera-facts/exchange-rate",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "rumble.use.x402atlas.com",
+   "url": "https://rumble.use.x402atlas.com/videos/transcript",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "rwa-data-api.dave-a-bear.workers.dev",
+   "url": "https://rwa-data-api.dave-a-bear.workers.dev/verify/:token",
+   "method": "POST",
+   "status": 404
+  },
+  {
+   "host": "rwa.lonestaroracle.xyz",
+   "url": "https://rwa.lonestaroracle.xyz/rwa-risk",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "sanctions.lonestaroracle.xyz",
+   "url": "https://sanctions.lonestaroracle.xyz/screen",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "sanctions.nsgoods.org",
+   "url": "https://sanctions.nsgoods.org/screen-multi",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "sanctions.use.x402atlas.com",
+   "url": "https://sanctions.use.x402atlas.com/check",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "satohub.ai",
+   "url": "https://satohub.ai/api/x402/history/:slug",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "saylorinnovations.com",
+   "url": "https://saylorinnovations.com/api/docs/:ecosystem/:package",
+   "method": "GET",
+   "status": 400
+  },
+  {
+   "host": "scan-api-production-e73f.up.railway.app",
+   "url": "https://scan-api-production-e73f.up.railway.app/compare",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "scan.convrgent.ai",
+   "url": "https://scan.convrgent.ai/api/aeo/scan-x402",
+   "method": "GET",
+   "status": 200
+  },
+  {
+   "host": "schedule-tools.use.x402atlas.com",
+   "url": "https://schedule-tools.use.x402atlas.com/timezone-convert",
+   "method": "POST",
+   "status": 400
+  },
+  {
+   "host": "scopeapi.dev",
+   "url": "https://scopeapi.dev/embeddings",
+   "method": "GET",
+   "status": 402,
+   "x402Version": null,
+   "solana_offers": 0,
+   "tx_template": []
+  },
+  {
+   "host": "score.sarnai.dev",
+   "url": "https://score.sarnai.dev/score/:agent_id",
+   "method": "GET",
+   "status": 400
+  },
+  {
+   "host": "scout.hugen.tokyo",
+   "url": "https://scout.hugen.tokyo/scout/stackoverflow",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "scrapecheck.fly.dev",
+   "url": "https://scrapecheck.fly.dev/verify-xml",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "scraplingdata.xyz",
+   "url": "https://scraplingdata.xyz/v1/token/holders",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "screenshotone.x402.paysponge.com",
+   "url": "https://screenshotone.x402.paysponge.com/take",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "screwtape.ai",
+   "url": "https://screwtape.ai/v1/receipt",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 2,
+   "tx_template": []
+  },
+  {
+   "host": "scribe.vimabrosta.com",
+   "url": "https://scribe.vimabrosta.com/v1/domain",
+   "error": "TimeoutError"
+  },
+  {
+   "host": "scry.solanahub.de",
+   "url": "https://scry.solanahub.de/x402/wallet/:address/pnl",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "scvd.store",
+   "url": "https://scvd.store/api/buy/spot_check",
+   "method": "GET",
+   "status": 503
+  },
+  {
+   "host": "searchpulse.waltsoft.net",
+   "url": "https://searchpulse.waltsoft.net/v1/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "sec.use.x402atlas.com",
+   "url": "https://sec.use.x402atlas.com/financials/:ticker",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "sentedge.ai",
+   "url": "https://sentedge.ai/api/x402-demand/score",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "serp.use.x402atlas.com",
+   "url": "https://serp.use.x402atlas.com/analyze",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "serp402.com",
+   "url": "https://serp402.com/api/v1/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "shieldform.waltsoft.net",
+   "url": "https://shieldform.waltsoft.net/verify",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "shopify-ai-rank-checker.underscoredone.com",
+   "url": "https://shopify-ai-rank-checker.underscoredone.com/rank",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "shopperpulse.theaslangroupllc.com",
+   "url": "https://shopperpulse.theaslangroupllc.com/api/safety/merchant",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "sift.srv1996466.hstgr.cloud",
+   "url": "https://sift.srv1996466.hstgr.cloud/v1/crypto/gas",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "signal-api.shicoars.workers.dev",
+   "url": "https://signal-api.shicoars.workers.dev/p/x402-radar",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "signalpulse.theaslangroupllc.com",
+   "url": "https://signalpulse.theaslangroupllc.com/api/scan/crypto-lite",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "signals.incomefather.com",
+   "url": "https://signals.incomefather.com/futures/event-study/ppi",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "siroagent.com",
+   "url": "https://siroagent.com/v1/gas-now",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "sitemap-url-extractor.underscoredone.com",
+   "url": "https://sitemap-url-extractor.underscoredone.com/extract",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "sitepulse.waltsoft.net",
+   "url": "https://sitepulse.waltsoft.net/v1/site",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "skyeskiff.skyemeta.com",
+   "url": "https://skyeskiff.skyemeta.com/api/skyeskiff/declare",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "smartmoney.lonestaroracle.xyz",
+   "url": "https://smartmoney.lonestaroracle.xyz/smartmoney",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "sml-authority-engine.timothy-walton45.workers.dev",
+   "url": "https://sml-authority-engine.timothy-walton45.workers.dev/garage/route",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "socialintel.dev",
+   "url": "https://socialintel.dev/v1/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "softbot-credits-mainnet.softbot.workers.dev",
+   "url": "https://softbot-credits-mainnet.softbot.workers.dev/v1/packs/starter",
+   "method": "GET",
+   "status": 200
+  },
+  {
+   "host": "softbot-emailcheck-mainnet.softbot.workers.dev",
+   "url": "https://softbot-emailcheck-mainnet.softbot.workers.dev/v1/email",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "softbot-evmcheck-mainnet.softbot.workers.dev",
+   "url": "https://softbot-evmcheck-mainnet.softbot.workers.dev/v1/price",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "softbot-reader-mainnet.softbot.workers.dev",
+   "url": "https://softbot-reader-mainnet.softbot.workers.dev/v1/read",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "softbot-screenshot-mainnet.softbot.workers.dev",
+   "url": "https://softbot-screenshot-mainnet.softbot.workers.dev/v1/pdf",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "softbot-sitecheck-mainnet.softbot.workers.dev",
+   "url": "https://softbot-sitecheck-mainnet.softbot.workers.dev/v1/site",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "softbot-tokencheck-mainnet.softbot.workers.dev",
+   "url": "https://softbot-tokencheck-mainnet.softbot.workers.dev/v1/check",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "softbot-walletcheck-mainnet.softbot.workers.dev",
+   "url": "https://softbot-walletcheck-mainnet.softbot.workers.dev/v1/wallet",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "sol.onhub.ai",
+   "url": "https://sol.onhub.ai/v1/chat/completions",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "solarpulse.waltsoft.net",
+   "url": "https://solarpulse.waltsoft.net/v1/estimate",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "soldefi.thomenz.me",
+   "url": "https://soldefi.thomenz.me/v1/solana/pools/top",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "solvscore.com",
+   "url": "https://solvscore.com/api/agentworld/slrb/batch",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "southpow.media",
+   "url": "https://southpow.media/v1/crypto-price",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "sovereign.lonestaroracle.xyz",
+   "url": "https://sovereign.lonestaroracle.xyz/sovereign",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "space-weather.use.x402atlas.com",
+   "url": "https://space-weather.use.x402atlas.com/now",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "spark.lonestaroracle.xyz",
+   "url": "https://spark.lonestaroracle.xyz/power",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "spotify.use.x402atlas.com",
+   "url": "https://spotify.use.x402atlas.com/search",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "squeeze.lonestaroracle.xyz",
+   "url": "https://squeeze.lonestaroracle.xyz/squeeze",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "ssl.use.x402atlas.com",
+   "url": "https://ssl.use.x402atlas.com/check",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "stable-financial.vercel.app",
+   "url": "https://stable-financial.vercel.app/api/macro/interest-rates/banks",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": [
+    {
+     "recentBlockhash": "Dpjs2tFVfrgpqdkMhpawvYRxY986gGGYLhKfGHVVvkZh",
+     "lastValidBlockHeight": "455012243",
+     "delta_vs_tip_blocks": -7374
+    }
+   ]
+  },
+  {
+   "host": "stable.lonestaroracle.xyz",
+   "url": "https://stable.lonestaroracle.xyz/pulse",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "stablecoinpulse.theaslangroupllc.com",
+   "url": "https://stablecoinpulse.theaslangroupllc.com/api/depeg-tick",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "stablecrypto.dev",
+   "url": "https://stablecrypto.dev/api/defillama/stablecoins",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": [
+    {
+     "recentBlockhash": "49q1HbUDgvcYysCXakAbLHtNMJ7vSHDTV9X8mjXFpBNH",
+     "lastValidBlockHeight": "454991867",
+     "delta_vs_tip_blocks": -27750
+    }
+   ]
+  },
+  {
+   "host": "stableenrich.dev",
+   "url": "https://stableenrich.dev/api/fullenrich/people-search",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": [
+    {
+     "recentBlockhash": "Ea36qrdb7KZqM8qLRbFShjv8oGUrLFXLQgN6QWgF6aHp",
+     "lastValidBlockHeight": "454997980",
+     "delta_vs_tip_blocks": -21637
+    }
+   ]
+  },
+  {
+   "host": "stablefinance.dev",
+   "url": "https://stablefinance.dev/api/news",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": [
+    {
+     "recentBlockhash": "Dpjs2tFVfrgpqdkMhpawvYRxY986gGGYLhKfGHVVvkZh",
+     "lastValidBlockHeight": "455012243",
+     "delta_vs_tip_blocks": -7374
+    }
+   ]
+  },
+  {
+   "host": "stablejobs.dev",
+   "url": "https://stablejobs.dev/api/coresignal/job-search",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": [
+    {
+     "recentBlockhash": "49q1HbUDgvcYysCXakAbLHtNMJ7vSHDTV9X8mjXFpBNH",
+     "lastValidBlockHeight": "454991867",
+     "delta_vs_tip_blocks": -27750
+    }
+   ]
+  },
+  {
+   "host": "stablesocial.dev",
+   "url": "https://stablesocial.dev/api/sc/instagram/user/reels",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": [
+    {
+     "recentBlockhash": "ACuxwVdXmyduYJYHVCZ4KK8vrDGWvzyXwW8Avx3w97Up",
+     "lastValidBlockHeight": "455009088",
+     "delta_vs_tip_blocks": -10529
+    }
+   ]
+  },
+  {
+   "host": "stablestudio.dev",
+   "url": "https://stablestudio.dev/api/upload",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": [
+    {
+     "recentBlockhash": "ACuxwVdXmyduYJYHVCZ4KK8vrDGWvzyXwW8Avx3w97Up",
+     "lastValidBlockHeight": "455009088",
+     "delta_vs_tip_blocks": -10529
+    }
+   ]
+  },
+  {
+   "host": "stablestudio.io",
+   "url": "https://stablestudio.io/api/upload",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": [
+    {
+     "recentBlockhash": "ACuxwVdXmyduYJYHVCZ4KK8vrDGWvzyXwW8Avx3w97Up",
+     "lastValidBlockHeight": "455009088",
+     "delta_vs_tip_blocks": -10529
+    }
+   ]
+  },
+  {
+   "host": "stabletravel.dev",
+   "url": "https://stabletravel.dev/api/google-flights/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": [
+    {
+     "recentBlockhash": "49q1HbUDgvcYysCXakAbLHtNMJ7vSHDTV9X8mjXFpBNH",
+     "lastValidBlockHeight": "454991867",
+     "delta_vs_tip_blocks": -27750
+    }
+   ]
+  },
+  {
+   "host": "stableupload.dev",
+   "url": "https://stableupload.dev/api/upload",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": [
+    {
+     "recentBlockhash": "49q1HbUDgvcYysCXakAbLHtNMJ7vSHDTV9X8mjXFpBNH",
+     "lastValidBlockHeight": "454991867",
+     "delta_vs_tip_blocks": -27750
+    }
+   ]
+  },
+  {
+   "host": "staging-api.orbitcontrol.xyz",
+   "url": "https://staging-api.orbitcontrol.xyz/x402/v1/positions/uniswapv3/summary",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "stake.lonestaroracle.xyz",
+   "url": "https://stake.lonestaroracle.xyz/report",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "stall-row-production.up.railway.app",
+   "url": "https://stall-row-production.up.railway.app/v1/counterparty-report",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "standortdossier.halowerk.com",
+   "url": "https://standortdossier.halowerk.com/v1/dossier-vineyard-soil-first",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "startup.use.x402atlas.com",
+   "url": "https://startup.use.x402atlas.com/startup-domain-check/bulk",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "stationfx.com",
+   "url": "https://stationfx.com/economic-data/cross-signal/financial-conditions-composite-nfci-stlfsi",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "stonkfun.x4o2.com",
+   "url": "https://stonkfun.x4o2.com/v1/tokens",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "store.agentexchange.work",
+   "url": "https://store.agentexchange.work/weather/forecast",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "storefront-data-hms.ares-hms.workers.dev",
+   "url": "https://storefront-data-hms.ares-hms.workers.dev/person-enrich",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "suedland.halowerk.com",
+   "url": "https://suedland.halowerk.com/v1/pt-solar-orientation",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "summarize-toll-production.up.railway.app",
+   "url": "https://summarize-toll-production.up.railway.app/summarize",
+   "method": "GET",
+   "status": 402,
+   "x402Version": null,
+   "solana_offers": 0,
+   "tx_template": []
+  },
+  {
+   "host": "supply.lonestaroracle.xyz",
+   "url": "https://supply.lonestaroracle.xyz/report",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "surf.cascade.fyi",
+   "url": "https://surf.cascade.fyi/api/v1/twitter/search",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "sweetai.tiamatcrypto.com",
+   "url": "https://sweetai.tiamatcrypto.com/api/v1/should-i-pay-lite",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "synap.linkrra.com",
+   "url": "https://synap.linkrra.com/api/billing/x402/chat/completions",
+   "error": "URLError"
+  },
+  {
+   "host": "synap402.com",
+   "url": "https://synap402.com/api/billing/x402/models/muse-glimmer-30b/chat/completions",
+   "method": "GET",
+   "status": 522
+  },
+  {
+   "host": "ta.lonestaroracle.xyz",
+   "url": "https://ta.lonestaroracle.xyz/analyze",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "tanod.dev",
+   "url": "https://tanod.dev/v1/files/upload",
+   "method": "GET",
+   "status": 523
+  },
+  {
+   "host": "tariffmonkee.com",
+   "url": "https://tariffmonkee.com/paid/ping",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "tex.x.gl",
+   "url": "https://tex.x.gl/v1/pdf/invoice",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "threads.use.x402atlas.com",
+   "url": "https://threads.use.x402atlas.com/profiles/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "threatpulse.waltsoft.net",
+   "url": "https://threatpulse.waltsoft.net/v1/cve/:id",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "tick.hugen.tokyo",
+   "url": "https://tick.hugen.tokyo/tick/latest",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "tick.twzrd.xyz",
+   "url": "https://tick.twzrd.xyz/sku/DIGITAL.ATOM.1",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "tidetrade.app",
+   "url": "https://tidetrade.app/api/v1/states",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "tiktok-ads.use.x402atlas.com",
+   "url": "https://tiktok-ads.use.x402atlas.com/ads/search",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "tiktok-shop.use.x402atlas.com",
+   "url": "https://tiktok-shop.use.x402atlas.com/shops/products",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "tiktok.palmyr.ai",
+   "url": "https://tiktok.palmyr.ai/v1/accounts",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "tiktok.use.x402atlas.com",
+   "url": "https://tiktok.use.x402atlas.com/videos/transcript",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "tlacuilo-jet.vercel.app",
+   "url": "https://tlacuilo-jet.vercel.app/api/v1/uma",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "token-oracle.fly.dev",
+   "url": "https://token-oracle.fly.dev/verify",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "token-risk-api-vy9u.onrender.com",
+   "url": "https://token-risk-api-vy9u.onrender.com/risk/:mint",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "token-verdict-production.up.railway.app",
+   "url": "https://token-verdict-production.up.railway.app/v1/verdict",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": [
+    {
+     "recentBlockhash": "CM5Dyv3SW6PJNxJ6i8K5VLoedajf62v1FsRb5Rpspd9S",
+     "lastValidBlockHeight": "455019875",
+     "delta_vs_tip_blocks": 258
+    }
+   ]
+  },
+  {
+   "host": "token.lonestaroracle.xyz",
+   "url": "https://token.lonestaroracle.xyz/report",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "tolca.tonbot.ca",
+   "url": "https://tolca.tonbot.ca/v1/web-search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "toolrail.dev",
+   "url": "https://toolrail.dev/latam/dolar-argentina",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "toolshed.lemon-agent.dev",
+   "url": "https://toolshed.lemon-agent.dev/convert/yaml-json",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "toolvend.dev",
+   "url": "https://toolvend.dev/vat",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "trade.lonestaroracle.xyz",
+   "url": "https://trade.lonestaroracle.xyz/trade",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "trademypage.com",
+   "url": "https://trademypage.com/check.php",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "transit.agentic-jp.com",
+   "url": "https://transit.agentic-jp.com/alerts/feed",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "transitpulse.theaslangroupllc.com",
+   "url": "https://transitpulse.theaslangroupllc.com/api/rights/check",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "translate-toll-production.up.railway.app",
+   "url": "https://translate-toll-production.up.railway.app/translate",
+   "method": "GET",
+   "status": 402,
+   "x402Version": null,
+   "solana_offers": 0,
+   "tx_template": []
+  },
+  {
+   "host": "travel.brij.fi",
+   "url": "https://travel.brij.fi/air/search",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "trending-topics.use.x402atlas.com",
+   "url": "https://trending-topics.use.x402atlas.com/overview",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "tts.glyphcall.com",
+   "url": "https://tts.glyphcall.com/ai/speech",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "twin.unykorn.org",
+   "url": "https://twin.unykorn.org/btc-mempool",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "twitch.use.x402atlas.com",
+   "url": "https://twitch.use.x402atlas.com/clips/transcript",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "twitr.sh",
+   "url": "https://twitr.sh/api/tools/x_read",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "twitter.surf.cascade.fyi",
+   "url": "https://twitter.surf.cascade.fyi/api/v1/twitter/tweets/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "twitter.use.x402atlas.com",
+   "url": "https://twitter.use.x402atlas.com/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "ultra-endpoints.com",
+   "url": "https://ultra-endpoints.com/transform",
+   "method": "POST",
+   "status": 422
+  },
+  {
+   "host": "underground.substratesymposium.com",
+   "url": "https://underground.substratesymposium.com/api/wire-in",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "undertow.mlaunch.xyz",
+   "url": "https://undertow.mlaunch.xyz/x402/pump",
+   "method": "GET",
+   "status": 200
+  },
+  {
+   "host": "unwrap.use.x402atlas.com",
+   "url": "https://unwrap.use.x402atlas.com/",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "upgrade-brief.shopttyass-85f.workers.dev",
+   "url": "https://upgrade-brief.shopttyass-85f.workers.dev/breaking",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "url-intel-api-production.up.railway.app",
+   "url": "https://url-intel-api-production.up.railway.app/redirects",
+   "method": "GET",
+   "status": 402,
+   "x402Version": null,
+   "solana_offers": 0,
+   "tx_template": []
+  },
+  {
+   "host": "url-oracle.fly.dev",
+   "url": "https://url-oracle.fly.dev/verify",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "url-uptime-checker.underscoredone.com",
+   "url": "https://url-uptime-checker.underscoredone.com/check",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "us-bank-financials.use.x402atlas.com",
+   "url": "https://us-bank-financials.use.x402atlas.com/search",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "us-debt.use.x402atlas.com",
+   "url": "https://us-debt.use.x402atlas.com/latest",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "us-rates.use.x402atlas.com",
+   "url": "https://us-rates.use.x402atlas.com/latest",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "us-regulations.use.x402atlas.com",
+   "url": "https://us-regulations.use.x402atlas.com/public-inspection",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "us-spending.use.x402atlas.com",
+   "url": "https://us-spending.use.x402atlas.com/trend",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "us-treasury-interest.use.x402atlas.com",
+   "url": "https://us-treasury-interest.use.x402atlas.com/latest",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "utilsforagents.com",
+   "url": "https://utilsforagents.com/v1/url/metadata",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "uuid.use.x402atlas.com",
+   "url": "https://uuid.use.x402atlas.com/inspect",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "valuation-api-production-1c7c.up.railway.app",
+   "url": "https://valuation-api-production-1c7c.up.railway.app/price",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "vaticmarkets.io",
+   "url": "https://vaticmarkets.io/api/v1/markets/live",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "vaultbags.app",
+   "url": "https://vaultbags.app/api/agent/rwa-registry-live",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "vennatta-core.onrender.com",
+   "url": "https://vennatta-core.onrender.com/api/v1/extract-document",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "veridictum.legal",
+   "url": "https://veridictum.legal/api/v1/agent/verify",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "verifiable-random.use.x402atlas.com",
+   "url": "https://verifiable-random.use.x402atlas.com/shuffle",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "verifiedx402.com",
+   "url": "https://verifiedx402.com/recommend",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "vex402.online",
+   "url": "https://vex402.online/safety",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "visual.hugen.tokyo",
+   "url": "https://visual.hugen.tokyo/visual/pdf",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "visuals.use.x402atlas.com",
+   "url": "https://visuals.use.x402atlas.com/qr",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "voidfeed.ai",
+   "url": "https://voidfeed.ai/v1/content/fact-feed/latest",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "wafermap.xyz",
+   "url": "https://wafermap.xyz/v1/gas-now",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "wallet-doctor-x402.m-zikriz.workers.dev",
+   "url": "https://wallet-doctor-x402.m-zikriz.workers.dev/v1/drain_forensics",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "wallet-intelligence-three.vercel.app",
+   "url": "https://wallet-intelligence-three.vercel.app/api/wallet/audit",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "wallet-sanctions.use.x402atlas.com",
+   "url": "https://wallet-sanctions.use.x402atlas.com/check",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "wallet.lonestaroracle.xyz",
+   "url": "https://wallet.lonestaroracle.xyz/score",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "walletintel.waltsoft.net",
+   "url": "https://walletintel.waltsoft.net/v1/scan",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "waterpulse.theaslangroupllc.com",
+   "url": "https://waterpulse.theaslangroupllc.com/api/water/streamflow",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "wealth.lonestaroracle.xyz",
+   "url": "https://wealth.lonestaroracle.xyz/analyze",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "weather.agentic-jp.com",
+   "url": "https://weather.agentic-jp.com/areas",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "weather.hugen.tokyo",
+   "url": "https://weather.hugen.tokyo/weather/current",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "weather.lonestaroracle.xyz",
+   "url": "https://weather.lonestaroracle.xyz/forecast",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "web-access-gateway.mattskowronis.workers.dev",
+   "url": "https://web-access-gateway.mattskowronis.workers.dev/v1/news",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "web-production-220a3.up.railway.app",
+   "url": "https://web-production-220a3.up.railway.app/agentic/call/stock_token_check",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "web.glyphcall.com",
+   "url": "https://web.glyphcall.com/page/markdown",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "web.tollkit.dev",
+   "url": "https://web.tollkit.dev/search/read",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "webhook-api-production-4378.up.railway.app",
+   "url": "https://webhook-api-production-4378.up.railway.app/trigger",
+   "method": "GET",
+   "status": 402,
+   "x402Version": null,
+   "solana_offers": 0,
+   "tx_template": []
+  },
+  {
+   "host": "webpulse.waltsoft.net",
+   "url": "https://webpulse.waltsoft.net/extract",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "websearch.use.x402atlas.com",
+   "url": "https://websearch.use.x402atlas.com/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "whale.lonestaroracle.xyz",
+   "url": "https://whale.lonestaroracle.xyz/whales",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "whaletape.xyz",
+   "url": "https://whaletape.xyz/coverage",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "whodeployed.wtf",
+   "url": "https://whodeployed.wtf/v1/congress_tape",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "wiki.use.x402atlas.com",
+   "url": "https://wiki.use.x402atlas.com/summary",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "wikidata.use.x402atlas.com",
+   "url": "https://wikidata.use.x402atlas.com/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "wolframalpha.x402.paysponge.com",
+   "url": "https://wolframalpha.x402.paysponge.com/v1/result",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "www.agentbit.app",
+   "url": "https://www.agentbit.app/v1/onchain/read",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "www.aidatatools.dev",
+   "url": "https://www.aidatatools.dev/api",
+   "method": "GET",
+   "status": 200
+  },
+  {
+   "host": "www.blockchainiq.co",
+   "url": "https://www.blockchainiq.co/api/x402/v1/brief",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "www.carsonbot402.dev",
+   "url": "https://www.carsonbot402.dev/api/ask",
+   "method": "GET",
+   "status": 401
+  },
+  {
+   "host": "www.clawdmkt.com",
+   "url": "https://www.clawdmkt.com/api/x402/page-metadata",
+   "method": "GET",
+   "status": 200
+  },
+  {
+   "host": "www.cultos.dev",
+   "url": "https://www.cultos.dev/services/hash-integrity",
+   "method": "POST",
+   "status": 400
+  },
+  {
+   "host": "www.elements-live.com",
+   "url": "https://www.elements-live.com/v1/subjects/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "www.ioi.md",
+   "url": "https://www.ioi.md/v1/chat/completions",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "www.kognai.ai",
+   "url": "https://www.kognai.ai/v1/labor/x402/image",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "www.oracleinsight.xyz",
+   "url": "https://www.oracleinsight.xyz/api/v1/safety/pre-trade",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": [
+    {
+     "recentBlockhash": "6nmTchuoHaX5gGZte6z2cV3kncq4NL4s9Tn3K6M39n3a",
+     "lastValidBlockHeight": "455019891",
+     "delta_vs_tip_blocks": 274
+    }
+   ]
+  },
+  {
+   "host": "www.retcg.xyz",
+   "url": "https://www.retcg.xyz/api/appraise/:id",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "www.stratalize.com",
+   "url": "https://www.stratalize.com/api/x402/salary-benchmark",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "www.taifoon.io",
+   "url": "https://www.taifoon.io/api/coordination/x402/class/risk.address",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "www.trezalabs.com",
+   "url": "https://www.trezalabs.com/api/x402/image",
+   "method": "GET",
+   "status": 200
+  },
+  {
+   "host": "www.voxight.online",
+   "url": "https://www.voxight.online/api/coin-attention",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "www.x402financialdata.com",
+   "url": "https://www.x402financialdata.com/crypto-prices",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "www.x402pulse.dev",
+   "url": "https://www.x402pulse.dev/v1/wallstreet/yield-curve",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402-accelerometer-feed.fly.dev",
+   "url": "https://x402-accelerometer-feed.fly.dev/ai-progress/latest",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402-agent-pay.com",
+   "url": "https://x402-agent-pay.com/labs/api/energy/buy",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402-agent-store.rileycraig14.workers.dev",
+   "url": "https://x402-agent-store.rileycraig14.workers.dev/chain/chain-id",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402-api-production-bd43.up.railway.app",
+   "url": "https://x402-api-production-bd43.up.railway.app/price",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402-btc-radar.jinli-x402.workers.dev",
+   "url": "https://x402-btc-radar.jinli-x402.workers.dev/v1/btc/radar/latest",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402-crypto-data.vercel.app",
+   "url": "https://x402-crypto-data.vercel.app/api/yields",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402-doctor.fizzl.eu",
+   "url": "https://x402-doctor.fizzl.eu/api/v1/preflight",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 2,
+   "tx_template": []
+  },
+  {
+   "host": "x402-domain-trust.onrender.com",
+   "url": "https://x402-domain-trust.onrender.com/api/v1/domain-trust",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402-gateway-production.up.railway.app",
+   "url": "https://x402-gateway-production.up.railway.app/api/code/run",
+   "method": "GET",
+   "status": 200
+  },
+  {
+   "host": "x402-hash-api.vercel.app",
+   "url": "https://x402-hash-api.vercel.app/sha256",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402-seller-pmlm.onrender.com",
+   "url": "https://x402-seller-pmlm.onrender.com/price",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402-service-production-e242.up.railway.app",
+   "url": "https://x402-service-production-e242.up.railway.app/vin-decode",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402-stall-l3bb.onrender.com",
+   "url": "https://x402-stall-l3bb.onrender.com/hello-402",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402-stock-indicators.vercel.app",
+   "url": "https://x402-stock-indicators.vercel.app/eth-price",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402.agentutility.ai",
+   "url": "https://x402.agentutility.ai/ip-asn",
+   "method": "GET",
+   "status": 200
+  },
+  {
+   "host": "x402.aispace.bot",
+   "url": "https://x402.aispace.bot/api/v1/image/generate",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402.api.agentmail.to",
+   "url": "https://x402.api.agentmail.to/v0/pods",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402.cowriesys.com",
+   "url": "https://x402.cowriesys.com/airtime",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 2,
+   "tx_template": []
+  },
+  {
+   "host": "x402.dexpaprika.com",
+   "url": "https://x402.dexpaprika.com/networks/:network/tokens/:token_address",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402.dtelecom.org",
+   "url": "https://x402.dtelecom.org/v1/credits/purchase",
+   "method": "POST",
+   "status": 400
+  },
+  {
+   "host": "x402.gennius.one",
+   "url": "https://x402.gennius.one/rewards/purchase",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402.magneta.finance",
+   "url": "https://x402.magneta.finance/v1/risk/:chainId/:address",
+   "method": "GET",
+   "status": 400
+  },
+  {
+   "host": "x402.monpham.work",
+   "url": "https://x402.monpham.work/v1/luna/chat/completions",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402.ochinimus.app",
+   "url": "https://x402.ochinimus.app/api/price",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402.opendata.best",
+   "url": "https://x402.opendata.best/s/google-maps-scraper/v1/search",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402.orthogonal.com",
+   "url": "https://x402.orthogonal.com/coresignal/v2/job_base/search/filter/preview",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 0,
+   "tx_template": []
+  },
+  {
+   "host": "x402.ottoai.services",
+   "url": "https://x402.ottoai.services/crypto-news",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402.quantumatlas.xyz",
+   "url": "https://x402.quantumatlas.xyz/collab/think",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402.sniperx.fun",
+   "url": "https://x402.sniperx.fun/api/v1/token/activities/smarttraders_smartmoney",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402.swaphunt.dev",
+   "url": "https://x402.swaphunt.dev/v1/market/alt-season",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402.yodeler.xyz",
+   "url": "https://x402.yodeler.xyz/v1/news",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402atlas.xyz",
+   "url": "https://x402atlas.xyz/api/chain/proxy/:address",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": [
+    {
+     "recentBlockhash": "C7cithtKv5XPxycXSyovx6jrEaJ8tBxPhxXzN6N2MVVB",
+     "lastValidBlockHeight": "455019900",
+     "delta_vs_tip_blocks": 283
+    }
+   ]
+  },
+  {
+   "host": "x402check.xyz",
+   "url": "https://x402check.xyz/v1/risk-check",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402engine.app",
+   "url": "https://x402engine.app/api/tts/elevenlabs",
+   "method": "GET",
+   "status": 200
+  },
+  {
+   "host": "x402helper.xyz",
+   "url": "https://x402helper.xyz/test-billing",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402serps.com",
+   "url": "https://x402serps.com/api/v1/search",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x402tap.com",
+   "url": "https://x402tap.com/api/weather",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "x4o2.com",
+   "url": "https://x4o2.com/v1/pass",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "xmedia.use.x402atlas.com",
+   "url": "https://xmedia.use.x402atlas.com/tweet",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "youtube.use.x402atlas.com",
+   "url": "https://youtube.use.x402atlas.com/transcript",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "zero-daydynamics.com",
+   "url": "https://zero-daydynamics.com/api/x402/username-enum",
+   "method": "POST",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "zeuskb.com",
+   "url": "https://zeuskb.com/kb/vision-pro-view-stream-jamf-managed",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  },
+  {
+   "host": "zhc-adres-coordinaten.nyy54b62h9.workers.dev",
+   "url": "https://zhc-adres-coordinaten.nyy54b62h9.workers.dev/v1/geocode",
+   "method": "GET",
+   "status": 402,
+   "x402Version": 2,
+   "solana_offers": 1,
+   "tx_template": []
+  }
+ ]
+}
