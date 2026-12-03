@@ -1,0 +1,826 @@
+{
+ "window": [
+  64726915,
+  65158914
+ ],
+ "rows": [
+  {
+   "payto": "0x7284d41b5b852f2bd4c99bdf95043d84452d299c",
+   "usdc": 3127.23,
+   "listed": 2,
+   "probed": 2,
+   "counts": {
+    "GET=HTTP405 POST=TOOBIG": 2
+   },
+   "per_url": [
+    {
+     "url": "https://ax1-new.vercel.app/api/dashboard/q-verdict/resource",
+     "GET": "HTTP405",
+     "POST": "TOOBIG"
+    },
+    {
+     "url": "https://console.ax1.vc/api/dashboard/q-verdict/resource",
+     "GET": "HTTP405",
+     "POST": "TOOBIG"
+    }
+   ]
+  },
+  {
+   "payto": "0x88a4cdea106f18e919613a4eaed8efdb2183e9ea",
+   "usdc": 103.03,
+   "listed": 1,
+   "probed": 1,
+   "counts": {
+    "GET=HTTP500 POST=HTTP405": 1
+   },
+   "per_url": [
+    {
+     "url": "https://ladyfortunalx402.vercel.app/api/fortune",
+     "GET": "HTTP500",
+     "POST": "HTTP405"
+    }
+   ]
+  },
+  {
+   "payto": "0x1e44fc9a16dc6c1aeee708ac50d07e1400548232",
+   "usdc": 9.11,
+   "listed": 15,
+   "probed": 15,
+   "counts": {
+    "GET=TOOBIG POST=TOOBIG": 6,
+    "GET=OK402 POST=OK402": 7,
+    "GET=HTTP404 POST=OK402": 1,
+    "GET=HTTP404 POST=TOOBIG": 1
+   },
+   "per_url": [
+    {
+     "url": "https://api.apivend.dev/v1/carbon-check",
+     "GET": "TOOBIG",
+     "POST": "TOOBIG"
+    },
+    {
+     "url": "https://api.apivend.dev/v1/company-standing",
+     "GET": "TOOBIG",
+     "POST": "TOOBIG"
+    },
+    {
+     "url": "https://api.apivend.dev/v1/counterparty-check",
+     "GET": "TOOBIG",
+     "POST": "TOOBIG"
+    },
+    {
+     "url": "https://api.apivend.dev/v1/iban-check",
+     "GET": "OK402",
+     "POST": "OK402"
+    },
+    {
+     "url": "https://api.apivend.dev/v1/invoice-check",
+     "GET": "HTTP404",
+     "POST": "OK402"
+    },
+    {
+     "url": "https://api.apivend.dev/v1/name-check",
+     "GET": "OK402",
+     "POST": "OK402"
+    },
+    {
+     "url": "https://api.apivend.dev/v1/package-check",
+     "GET": "OK402",
+     "POST": "OK402"
+    },
+    {
+     "url": "https://api.apivend.dev/v1/sanctions-screen",
+     "GET": "TOOBIG",
+     "POST": "TOOBIG"
+    },
+    {
+     "url": "https://api.apivend.dev/v1/sanctions-screen/batch",
+     "GET": "HTTP404",
+     "POST": "TOOBIG"
+    },
+    {
+     "url": "https://api.apivend.dev/v1/token-check",
+     "GET": "TOOBIG",
+     "POST": "TOOBIG"
+    },
+    {
+     "url": "https://api.apivend.dev/v1/token-verdict",
+     "GET": "TOOBIG",
+     "POST": "TOOBIG"
+    },
+    {
+     "url": "https://api.apivend.dev/v1/vessel-screen",
+     "GET": "OK402",
+     "POST": "OK402"
+    },
+    {
+     "url": "https://api.apivend.dev/v1/wallet-check",
+     "GET": "OK402",
+     "POST": "OK402"
+    },
+    {
+     "url": "https://api.apivend.dev/v1/x402-inspect",
+     "GET": "OK402",
+     "POST": "OK402"
+    },
+    {
+     "url": "https://ask.apivend.dev/v1/ask",
+     "GET": "OK402",
+     "POST": "OK402"
+    }
+   ]
+  },
+  {
+   "payto": "0x6d6e695b09861467c7d462f5aaf31cf3540b9192",
+   "usdc": 3.65,
+   "listed": 3,
+   "probed": 3,
+   "counts": {
+    "GET=HTTP404 POST=TOOBIG": 2,
+    "GET=HTTP404 POST=OK402": 1
+   },
+   "per_url": [
+    {
+     "url": "https://api.aidress.ai/pay/agent_exa_ai",
+     "GET": "HTTP404",
+     "POST": "TOOBIG"
+    },
+    {
+     "url": "https://api.exa.ai/contents",
+     "GET": "HTTP404",
+     "POST": "OK402"
+    },
+    {
+     "url": "https://api.exa.ai/search",
+     "GET": "HTTP404",
+     "POST": "TOOBIG"
+    }
+   ]
+  },
+  {
+   "payto": "0x859717b662a155de713d2ec45bdcad7a8a3232e1",
+   "usdc": 3.15,
+   "listed": 5,
+   "probed": 5,
+   "counts": {
+    "GET=ClientConnectorDNSError POST=ClientConnectorDNSError": 5
+   },
+   "per_url": [
+    {
+     "url": "https://forensic.launchforce.com/v1/forensics/dilution/AAPL",
+     "GET": "ClientConnectorDNSError",
+     "POST": "ClientConnectorDNSError"
+    },
+    {
+     "url": "https://forensic.launchforce.com/v1/forensics/incentives/AAPL",
+     "GET": "ClientConnectorDNSError",
+     "POST": "ClientConnectorDNSError"
+    },
+    {
+     "url": "https://forensic.launchforce.com/v1/forensics/quality/AAPL",
+     "GET": "ClientConnectorDNSError",
+     "POST": "ClientConnectorDNSError"
+    },
+    {
+     "url": "https://forensic.launchforce.com/v1/forensics/redline/AAPL",
+     "GET": "ClientConnectorDNSError",
+     "POST": "ClientConnectorDNSError"
+    },
+    {
+     "url": "https://forensic.launchforce.com/v1/forensics/segments/AAPL",
+     "GET": "ClientConnectorDNSError",
+     "POST": "ClientConnectorDNSError"
+    }
+   ]
+  },
+  {
+   "payto": "0xdd257723b86b4947483905cdacbbbc70facf2ec0",
+   "usdc": 0.59,
+   "listed": 169,
+   "probed": 60,
+   "counts": {
+    "GET=OK402 POST=HTTP405": 45,
+    "GET=TOOBIG POST=HTTP405": 15
+   },
+   "per_url": [
+    {
+     "url": "https://stabletravel.dev/api/flightaware/airports",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/airports/BLR/flights/departures",
+     "GET": "TOOBIG",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/airports/CDG/weather/observations",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/airports/DXB/weather/observations",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/airports/EGLL/weather/forecast",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/airports/HND/weather/observations",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/airports/KDFW/weather/observations",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/airports/KJFK",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/airports/KJFK/flights/scheduled-departures",
+     "GET": "TOOBIG",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/airports/KLAX/weather/observations",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/airports/KORD/delays",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/airports/KSEA/weather/observations",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/airports/KSFO/delays",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/airports/KSFO/flights/departures",
+     "GET": "TOOBIG",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/airports/KSFO/flights/scheduled-departures",
+     "GET": "TOOBIG",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/airports/KSFO/weather/observations",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/airports/LHR/weather/observations",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/airports/RJTT/weather/observations",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/airports/VCBI/flights/scheduled-arrivals",
+     "GET": "TOOBIG",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/airports/nearby",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/disruption-counts/origin",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/flights/AA1219",
+     "GET": "TOOBIG",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/flights/AA2965",
+     "GET": "TOOBIG",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/flights/AA521",
+     "GET": "TOOBIG",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/flights/AAL100",
+     "GET": "TOOBIG",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/flights/BA117",
+     "GET": "TOOBIG",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/flights/DL691",
+     "GET": "TOOBIG",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/flights/IBE6275",
+     "GET": "TOOBIG",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/flights/UA1",
+     "GET": "TOOBIG",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/flights/UAL1-1794643364-airline-849p/position",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/flightaware/flights/UAL123",
+     "GET": "TOOBIG",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/google-flights/booking",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/availability",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/search",
+     "GET": "TOOBIG",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/373d986vq7xRVebEoj3HvKgK0UO",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/387XoAmISar3PykYPyPwh7xrcz7",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/38b1ERnR6AG0hzChSH1WxL4uxRL",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/38rYNXLusI1t6puC91oSkE1qLVf",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/39ryUbTq3mQmG9GwRLFQvTJhstm",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/3A375ljo7ayFcgIet4N4htpq9E9",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/3AKOZUqAP6c1zTFRkyqwwQfyM27",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/3ASpQhJ4DhLGluiXJqrJg89cBgs",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/3B0MYnTRuC670wGTdP6KzckmLgJ",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/3BHNpDioXDLjKuocFES7axCZ4jM",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/3BSZf04xi55DQkRahPycgYB30FG",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/3Bc3DfrLjnJymqLc3wrKE9Va30r",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/3Bc3KYKiEi0qzlFUlynoKryDVcd",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/3Bc3Ojh3xgNYlyTupezNixzKPgb",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/3BjYC8yRaM1Fn8HjSv6DCKekz3L",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/3BjYK7tH7ksaUH3BMdpxHtzbr6t",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/3BjYOutiprMt78m7IBtxjqqK85v",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/3C698SnvP9u6NppomUbSrJvHu5Z",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/3CEfirZxp8pcbE8wWAixUeKZPSw",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/3CPsVMbQEDgo1gBDgXqnDJckeAs",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/3CPsatAPMDVTESI7Qq26V4t7438",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/3CloYXhBTpG4Gc9CgGRJu0uqBMU",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/3DEkDiJtAKuL76q7X6KAGvwfq5o",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/3DpWnzaG2WfFMYd3hdUWJxmtJGE",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/3DxzmzVVHo5oHhUjSGP5hxIvBrk",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://stabletravel.dev/api/seats-aero/trips/3EYjqgbwVNePTESNCzKqr6t8vhh",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    }
+   ]
+  },
+  {
+   "payto": "0x8c128f1ee62bb5e47867cfbae2ad89be325df1b2",
+   "usdc": 0.41,
+   "listed": 162,
+   "probed": 60,
+   "counts": {
+    "GET=HTTP405 POST=OK402": 14,
+    "GET=HTTP405 POST=TOOBIG": 11,
+    "GET=HTTP405 POST=HTTP400": 13,
+    "GET=TOOBIG POST=HTTP405": 10,
+    "GET=OK402 POST=HTTP405": 10,
+    "GET=HTTP400 POST=OK402": 1,
+    "GET=OK402 POST=OK402": 1
+   },
+   "per_url": [
+    {
+     "url": "https://agent-arcade.use.x402atlas.com/chess/check",
+     "GET": "HTTP405",
+     "POST": "OK402"
+    },
+    {
+     "url": "https://agent-arcade.use.x402atlas.com/gridlock/check",
+     "GET": "HTTP405",
+     "POST": "TOOBIG"
+    },
+    {
+     "url": "https://agent-arcade.use.x402atlas.com/shortest-path/check",
+     "GET": "HTTP405",
+     "POST": "OK402"
+    },
+    {
+     "url": "https://agent-arcade.use.x402atlas.com/trivia/check",
+     "GET": "HTTP405",
+     "POST": "OK402"
+    },
+    {
+     "url": "https://agent-arcade.use.x402atlas.com/twenty-four/check",
+     "GET": "HTTP405",
+     "POST": "OK402"
+    },
+    {
+     "url": "https://artifact-inspector.use.x402atlas.com/certificate",
+     "GET": "HTTP405",
+     "POST": "HTTP400"
+    },
+    {
+     "url": "https://artifact-inspector.use.x402atlas.com/file",
+     "GET": "HTTP405",
+     "POST": "HTTP400"
+    },
+    {
+     "url": "https://artifact-inspector.use.x402atlas.com/jwt",
+     "GET": "HTTP405",
+     "POST": "HTTP400"
+    },
+    {
+     "url": "https://biomedical-grants.use.x402atlas.com/recent",
+     "GET": "TOOBIG",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://biomedical-grants.use.x402atlas.com/trend",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://bluesky.use.x402atlas.com/posts/details",
+     "GET": "HTTP405",
+     "POST": "TOOBIG"
+    },
+    {
+     "url": "https://brazil-macro.use.x402atlas.com/selic/latest",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://chain-tools.use.x402atlas.com/evm/abi-decode",
+     "GET": "HTTP405",
+     "POST": "HTTP400"
+    },
+    {
+     "url": "https://chain-tools.use.x402atlas.com/evm/address-checksum",
+     "GET": "HTTP405",
+     "POST": "HTTP400"
+    },
+    {
+     "url": "https://chain-tools.use.x402atlas.com/merkle/build",
+     "GET": "HTTP405",
+     "POST": "HTTP400"
+    },
+    {
+     "url": "https://chain-tools.use.x402atlas.com/solana/pda",
+     "GET": "HTTP405",
+     "POST": "HTTP400"
+    },
+    {
+     "url": "https://clinical-trials.use.x402atlas.com/search",
+     "GET": "TOOBIG",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://decision-solver.use.x402atlas.com/bin-pack",
+     "GET": "HTTP405",
+     "POST": "HTTP400"
+    },
+    {
+     "url": "https://decision-solver.use.x402atlas.com/knapsack",
+     "GET": "HTTP405",
+     "POST": "HTTP400"
+    },
+    {
+     "url": "https://dependency-risk.use.x402atlas.com/package",
+     "GET": "HTTP405",
+     "POST": "HTTP400"
+    },
+    {
+     "url": "https://earthquakes.use.x402atlas.com/recent",
+     "GET": "TOOBIG",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://ebay.use.x402atlas.com/product",
+     "GET": "TOOBIG",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://exchange.use.x402atlas.com/currency-exchange-rate",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://facebook-ads.use.x402atlas.com/advertisers/search",
+     "GET": "HTTP405",
+     "POST": "OK402"
+    },
+    {
+     "url": "https://facebook-events.use.x402atlas.com/events/search",
+     "GET": "HTTP400",
+     "POST": "OK402"
+    },
+    {
+     "url": "https://facebook-marketplace.use.x402atlas.com/locations/search",
+     "GET": "HTTP405",
+     "POST": "OK402"
+    },
+    {
+     "url": "https://facebook.use.x402atlas.com/posts/comments",
+     "GET": "HTTP405",
+     "POST": "OK402"
+    },
+    {
+     "url": "https://facebook.use.x402atlas.com/posts/transcript",
+     "GET": "HTTP405",
+     "POST": "OK402"
+    },
+    {
+     "url": "https://facebook.use.x402atlas.com/profiles/lookup",
+     "GET": "HTTP405",
+     "POST": "OK402"
+    },
+    {
+     "url": "https://facebook.use.x402atlas.com/profiles/posts",
+     "GET": "HTTP405",
+     "POST": "TOOBIG"
+    },
+    {
+     "url": "https://facebook.use.x402atlas.com/videos/search",
+     "GET": "HTTP405",
+     "POST": "TOOBIG"
+    },
+    {
+     "url": "https://fda-drugs.use.x402atlas.com/label",
+     "GET": "TOOBIG",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://flights.use.x402atlas.com/search/:departure/:arrival",
+     "GET": "TOOBIG",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://github.use.x402atlas.com/trending/repositories",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://google-ads.use.x402atlas.com/ads/details",
+     "GET": "HTTP405",
+     "POST": "OK402"
+    },
+    {
+     "url": "https://google-patents.use.x402atlas.com/patent",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://holidays.use.x402atlas.com/add-business-days",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://holidays.use.x402atlas.com/check",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://holidays.use.x402atlas.com/next",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://kwai.use.x402atlas.com/posts/details",
+     "GET": "HTTP405",
+     "POST": "TOOBIG"
+    },
+    {
+     "url": "https://kwai.use.x402atlas.com/profiles/posts",
+     "GET": "HTTP405",
+     "POST": "TOOBIG"
+    },
+    {
+     "url": "https://linkedin-ads.use.x402atlas.com/ads/details",
+     "GET": "HTTP405",
+     "POST": "OK402"
+    },
+    {
+     "url": "https://linkedin.use.x402atlas.com/posts/lookup",
+     "GET": "HTTP405",
+     "POST": "TOOBIG"
+    },
+    {
+     "url": "https://linkedin.use.x402atlas.com/posts/transcript",
+     "GET": "HTTP405",
+     "POST": "TOOBIG"
+    },
+    {
+     "url": "https://papers.use.x402atlas.com/search",
+     "GET": "TOOBIG",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://peru-macro.use.x402atlas.com/policy-rate/latest",
+     "GET": "TOOBIG",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://pinterest.use.x402atlas.com/pins/details",
+     "GET": "HTTP405",
+     "POST": "TOOBIG"
+    },
+    {
+     "url": "https://pinterest.use.x402atlas.com/topics/details",
+     "GET": "HTTP405",
+     "POST": "OK402"
+    },
+    {
+     "url": "https://polymarket.use.x402atlas.com/search",
+     "GET": "TOOBIG",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://rumble.use.x402atlas.com/videos/comments",
+     "GET": "HTTP405",
+     "POST": "OK402"
+    },
+    {
+     "url": "https://rumble.use.x402atlas.com/videos/search",
+     "GET": "HTTP405",
+     "POST": "OK402"
+    },
+    {
+     "url": "https://schedule-tools.use.x402atlas.com/availability-intersect",
+     "GET": "HTTP405",
+     "POST": "HTTP400"
+    },
+    {
+     "url": "https://schedule-tools.use.x402atlas.com/intervals-merge",
+     "GET": "HTTP405",
+     "POST": "HTTP400"
+    },
+    {
+     "url": "https://schedule-tools.use.x402atlas.com/timezone-convert",
+     "GET": "HTTP405",
+     "POST": "HTTP400"
+    },
+    {
+     "url": "https://sec.use.x402atlas.com/filings/:ticker",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://space-weather.use.x402atlas.com/alerts",
+     "GET": "OK402",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://space-weather.use.x402atlas.com/now",
+     "GET": "TOOBIG",
+     "POST": "HTTP405"
+    },
+    {
+     "url": "https://threads.use.x402atlas.com/posts/details",
+     "GET": "HTTP405",
+     "POST": "TOOBIG"
+    },
+    {
+     "url": "https://threads.use.x402atlas.com/profiles/search",
+     "GET": "OK402",
+     "POST": "OK402"
+    },
+    {
+     "url": "https://tiktok-ads.use.x402atlas.com/ads/search",
+     "GET": "HTTP405",
+     "POST": "TOOBIG"
+    }
+   ]
+  }
+ ]
+}
