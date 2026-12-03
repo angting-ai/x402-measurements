@@ -1,0 +1,74 @@
+{
+ "ax1-new.vercel.app": {
+  "none": 1
+ },
+ "console.ax1.vc": {
+  "none": 1
+ },
+ "api.apivend.dev": {
+  "none": 13
+ },
+ "api.aidress.ai": {
+  "auth-window": 1
+ },
+ "api.exa.ai": {
+  "auth-window": 1
+ },
+ "stabletravel.dev": {
+  "tx-template": 15
+ },
+ "agent-arcade.use.x402atlas.com": {
+  "none": 1
+ },
+ "biomedical-grants.use.x402atlas.com": {
+  "none": 1
+ },
+ "bluesky.use.x402atlas.com": {
+  "none": 1
+ },
+ "clinical-trials.use.x402atlas.com": {
+  "none": 1
+ },
+ "earthquakes.use.x402atlas.com": {
+  "none": 1
+ },
+ "ebay.use.x402atlas.com": {
+  "none": 1
+ },
+ "facebook.use.x402atlas.com": {
+  "none": 2
+ },
+ "fda-drugs.use.x402atlas.com": {
+  "none": 1
+ },
+ "flights.use.x402atlas.com": {
+  "none": 1
+ },
+ "kwai.use.x402atlas.com": {
+  "none": 2
+ },
+ "linkedin.use.x402atlas.com": {
+  "none": 2
+ },
+ "papers.use.x402atlas.com": {
+  "none": 1
+ },
+ "peru-macro.use.x402atlas.com": {
+  "none": 1
+ },
+ "pinterest.use.x402atlas.com": {
+  "none": 1
+ },
+ "polymarket.use.x402atlas.com": {
+  "none": 1
+ },
+ "space-weather.use.x402atlas.com": {
+  "none": 1
+ },
+ "threads.use.x402atlas.com": {
+  "none": 1
+ },
+ "tiktok-ads.use.x402atlas.com": {
+  "none": 1
+ }
+}
