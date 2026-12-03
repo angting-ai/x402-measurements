@@ -1,0 +1,2287 @@
+{
+ "measured_utc": "2026-12-03T06:38Z",
+ "source": "\u516c\u958b/x402-measurements/data/over-limit-routes-per-method-2026-12-03.json",
+ "rows": [
+  {
+   "payto": "0x7284d41b5b852f2bd4c99bdf95043d84452d299c",
+   "url": "https://ax1-new.vercel.app/api/dashboard/q-verdict/resource",
+   "method": "POST",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    9940,
+    9940
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "20000",
+     "maxAmountRequired": null,
+     "payTo": "0x7284D41b5b852F2bd4c99bDf95043D84452d299C",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": false,
+   "body_keys": [
+    "status",
+    "supported_token_chains",
+    "availability",
+    "message"
+   ]
+  },
+  {
+   "payto": "0x7284d41b5b852f2bd4c99bdf95043d84452d299c",
+   "url": "https://console.ax1.vc/api/dashboard/q-verdict/resource",
+   "method": "POST",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    9912,
+    9912
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "20000",
+     "maxAmountRequired": null,
+     "payTo": "0x7284D41b5b852F2bd4c99bDf95043D84452d299C",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": false,
+   "body_keys": [
+    "status",
+    "supported_token_chains",
+    "availability",
+    "message"
+   ]
+  },
+  {
+   "payto": "0x1e44fc9a16dc6c1aeee708ac50d07e1400548232",
+   "url": "https://api.apivend.dev/v1/carbon-check",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    13980,
+    13980
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "100000",
+     "maxAmountRequired": null,
+     "payTo": "0x1e44fC9a16Dc6C1AeEe708ac50D07E1400548232",
+     "maxTimeoutSeconds": 60
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "x402Version",
+    "error",
+    "resource",
+    "accepts",
+    "extensions"
+   ]
+  },
+  {
+   "payto": "0x1e44fc9a16dc6c1aeee708ac50d07e1400548232",
+   "url": "https://api.apivend.dev/v1/carbon-check",
+   "method": "POST",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    13980,
+    13980
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "100000",
+     "maxAmountRequired": null,
+     "payTo": "0x1e44fC9a16Dc6C1AeEe708ac50D07E1400548232",
+     "maxTimeoutSeconds": 60
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "x402Version",
+    "error",
+    "resource",
+    "accepts",
+    "extensions"
+   ]
+  },
+  {
+   "payto": "0x1e44fc9a16dc6c1aeee708ac50d07e1400548232",
+   "url": "https://api.apivend.dev/v1/company-standing",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    9944,
+    9944
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "150000",
+     "maxAmountRequired": null,
+     "payTo": "0x1e44fC9a16Dc6C1AeEe708ac50D07E1400548232",
+     "maxTimeoutSeconds": 60
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "x402Version",
+    "error",
+    "resource",
+    "accepts",
+    "extensions"
+   ]
+  },
+  {
+   "payto": "0x1e44fc9a16dc6c1aeee708ac50d07e1400548232",
+   "url": "https://api.apivend.dev/v1/company-standing",
+   "method": "POST",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    9944,
+    9944
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "150000",
+     "maxAmountRequired": null,
+     "payTo": "0x1e44fC9a16Dc6C1AeEe708ac50D07E1400548232",
+     "maxTimeoutSeconds": 60
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "x402Version",
+    "error",
+    "resource",
+    "accepts",
+    "extensions"
+   ]
+  },
+  {
+   "payto": "0x1e44fc9a16dc6c1aeee708ac50d07e1400548232",
+   "url": "https://api.apivend.dev/v1/counterparty-check",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    9072,
+    9072
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "100000",
+     "maxAmountRequired": null,
+     "payTo": "0x1e44fC9a16Dc6C1AeEe708ac50D07E1400548232",
+     "maxTimeoutSeconds": 60
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "x402Version",
+    "error",
+    "resource",
+    "accepts",
+    "extensions"
+   ]
+  },
+  {
+   "payto": "0x1e44fc9a16dc6c1aeee708ac50d07e1400548232",
+   "url": "https://api.apivend.dev/v1/counterparty-check",
+   "method": "POST",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    9072,
+    9072
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "100000",
+     "maxAmountRequired": null,
+     "payTo": "0x1e44fC9a16Dc6C1AeEe708ac50D07E1400548232",
+     "maxTimeoutSeconds": 60
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "x402Version",
+    "error",
+    "resource",
+    "accepts",
+    "extensions"
+   ]
+  },
+  {
+   "payto": "0x1e44fc9a16dc6c1aeee708ac50d07e1400548232",
+   "url": "https://api.apivend.dev/v1/sanctions-screen",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    8584,
+    8584
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "50000",
+     "maxAmountRequired": null,
+     "payTo": "0x1e44fC9a16Dc6C1AeEe708ac50D07E1400548232",
+     "maxTimeoutSeconds": 60
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "x402Version",
+    "error",
+    "resource",
+    "accepts",
+    "extensions"
+   ]
+  },
+  {
+   "payto": "0x1e44fc9a16dc6c1aeee708ac50d07e1400548232",
+   "url": "https://api.apivend.dev/v1/sanctions-screen",
+   "method": "POST",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    8584,
+    8584
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "50000",
+     "maxAmountRequired": null,
+     "payTo": "0x1e44fC9a16Dc6C1AeEe708ac50D07E1400548232",
+     "maxTimeoutSeconds": 60
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "x402Version",
+    "error",
+    "resource",
+    "accepts",
+    "extensions"
+   ]
+  },
+  {
+   "payto": "0x1e44fc9a16dc6c1aeee708ac50d07e1400548232",
+   "url": "https://api.apivend.dev/v1/sanctions-screen/batch",
+   "method": "POST",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    8848,
+    8848
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "1500000",
+     "maxAmountRequired": null,
+     "payTo": "0x1e44fC9a16Dc6C1AeEe708ac50D07E1400548232",
+     "maxTimeoutSeconds": 60
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "x402Version",
+    "error",
+    "resource",
+    "accepts",
+    "extensions"
+   ]
+  },
+  {
+   "payto": "0x1e44fc9a16dc6c1aeee708ac50d07e1400548232",
+   "url": "https://api.apivend.dev/v1/token-check",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    11280,
+    11280
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x1e44fC9a16Dc6C1AeEe708ac50D07E1400548232",
+     "maxTimeoutSeconds": 60
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "x402Version",
+    "error",
+    "resource",
+    "accepts",
+    "extensions"
+   ]
+  },
+  {
+   "payto": "0x1e44fc9a16dc6c1aeee708ac50d07e1400548232",
+   "url": "https://api.apivend.dev/v1/token-check",
+   "method": "POST",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    11280,
+    11280
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x1e44fC9a16Dc6C1AeEe708ac50D07E1400548232",
+     "maxTimeoutSeconds": 60
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "x402Version",
+    "error",
+    "resource",
+    "accepts",
+    "extensions"
+   ]
+  },
+  {
+   "payto": "0x1e44fc9a16dc6c1aeee708ac50d07e1400548232",
+   "url": "https://api.apivend.dev/v1/token-verdict",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    14096,
+    14096
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "20000",
+     "maxAmountRequired": null,
+     "payTo": "0x1e44fC9a16Dc6C1AeEe708ac50D07E1400548232",
+     "maxTimeoutSeconds": 60
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "x402Version",
+    "error",
+    "resource",
+    "accepts",
+    "extensions"
+   ]
+  },
+  {
+   "payto": "0x1e44fc9a16dc6c1aeee708ac50d07e1400548232",
+   "url": "https://api.apivend.dev/v1/token-verdict",
+   "method": "POST",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    14096,
+    14096
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "20000",
+     "maxAmountRequired": null,
+     "payTo": "0x1e44fC9a16Dc6C1AeEe708ac50D07E1400548232",
+     "maxTimeoutSeconds": 60
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "x402Version",
+    "error",
+    "resource",
+    "accepts",
+    "extensions"
+   ]
+  },
+  {
+   "payto": "0x6d6e695b09861467c7d462f5aaf31cf3540b9192",
+   "url": "https://api.aidress.ai/pay/agent_exa_ai",
+   "method": "POST",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    9116,
+    9116
+   ],
+   "static": false,
+   "diff_fields": [
+    ".extensions.agentkit.info.issuedAt",
+    ".extensions.agentkit.info.nonce"
+   ],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "7000",
+     "maxAmountRequired": null,
+     "payTo": "0x6d6E695b09861467c7d462f5AAF31cF3540B9192",
+     "maxTimeoutSeconds": 60
+    },
+    {
+     "scheme": "exact",
+     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+     "amount": "7000",
+     "maxAmountRequired": null,
+     "payTo": "12Ec2cJmfR1C9uwejzxcuMhUgEC7wDrLgm1wBvvR5w9E",
+     "maxTimeoutSeconds": 60
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "7000",
+     "maxAmountRequired": null,
+     "payTo": "0xB98eF29eb2be19Ae646A8FC0248255B90A332dbC",
+     "maxTimeoutSeconds": 604900
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "requestId",
+    "error",
+    "tag",
+    "x402Version",
+    "resource",
+    "accepts",
+    "extensions"
+   ]
+  },
+  {
+   "payto": "0x6d6e695b09861467c7d462f5aaf31cf3540b9192",
+   "url": "https://api.exa.ai/search",
+   "method": "POST",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    8472,
+    8472
+   ],
+   "static": false,
+   "diff_fields": [
+    ".extensions.agentkit.info.issuedAt",
+    ".extensions.agentkit.info.nonce"
+   ],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "7000",
+     "maxAmountRequired": null,
+     "payTo": "0x6d6E695b09861467c7d462f5AAF31cF3540B9192",
+     "maxTimeoutSeconds": 60
+    },
+    {
+     "scheme": "exact",
+     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+     "amount": "7000",
+     "maxAmountRequired": null,
+     "payTo": "12Ec2cJmfR1C9uwejzxcuMhUgEC7wDrLgm1wBvvR5w9E",
+     "maxTimeoutSeconds": 60
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "7000",
+     "maxAmountRequired": null,
+     "payTo": "0xB98eF29eb2be19Ae646A8FC0248255B90A332dbC",
+     "maxTimeoutSeconds": 604900
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "requestId",
+    "error",
+    "tag",
+    "x402Version",
+    "resource",
+    "accepts",
+    "extensions"
+   ]
+  },
+  {
+   "payto": "0xdd257723b86b4947483905cdacbbbc70facf2ec0",
+   "url": "https://stabletravel.dev/api/flightaware/airports/BLR/flights/departures",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    8808,
+    8808
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0xDd257723b86B4947483905cdAcBbBC70fACF2ec0",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "6u5LMGQC2qk9peNibahmRWxGVXrBypk8nhTCcqtiuqMY",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": false,
+   "body_keys": "NoneType"
+  },
+  {
+   "payto": "0xdd257723b86b4947483905cdacbbbc70facf2ec0",
+   "url": "https://stabletravel.dev/api/flightaware/airports/KJFK/flights/scheduled-departures",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    8876,
+    8876
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0xDd257723b86B4947483905cdAcBbBC70fACF2ec0",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "6u5LMGQC2qk9peNibahmRWxGVXrBypk8nhTCcqtiuqMY",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": false,
+   "body_keys": "NoneType"
+  },
+  {
+   "payto": "0xdd257723b86b4947483905cdacbbbc70facf2ec0",
+   "url": "https://stabletravel.dev/api/flightaware/airports/KSFO/flights/departures",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    8808,
+    8808
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0xDd257723b86B4947483905cdAcBbBC70fACF2ec0",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "6u5LMGQC2qk9peNibahmRWxGVXrBypk8nhTCcqtiuqMY",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": false,
+   "body_keys": "NoneType"
+  },
+  {
+   "payto": "0xdd257723b86b4947483905cdacbbbc70facf2ec0",
+   "url": "https://stabletravel.dev/api/flightaware/airports/KSFO/flights/scheduled-departures",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    8876,
+    8876
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0xDd257723b86B4947483905cdAcBbBC70fACF2ec0",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "6u5LMGQC2qk9peNibahmRWxGVXrBypk8nhTCcqtiuqMY",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": false,
+   "body_keys": "NoneType"
+  },
+  {
+   "payto": "0xdd257723b86b4947483905cdacbbbc70facf2ec0",
+   "url": "https://stabletravel.dev/api/flightaware/airports/VCBI/flights/scheduled-arrivals",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    8860,
+    8860
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0xDd257723b86B4947483905cdAcBbBC70fACF2ec0",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "6u5LMGQC2qk9peNibahmRWxGVXrBypk8nhTCcqtiuqMY",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": false,
+   "body_keys": "NoneType"
+  },
+  {
+   "payto": "0xdd257723b86b4947483905cdacbbbc70facf2ec0",
+   "url": "https://stabletravel.dev/api/flightaware/flights/AA1219",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    10312,
+    10312
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0xDd257723b86B4947483905cdAcBbBC70fACF2ec0",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "6u5LMGQC2qk9peNibahmRWxGVXrBypk8nhTCcqtiuqMY",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": false,
+   "body_keys": "NoneType"
+  },
+  {
+   "payto": "0xdd257723b86b4947483905cdacbbbc70facf2ec0",
+   "url": "https://stabletravel.dev/api/flightaware/flights/AA2965",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    10312,
+    10312
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0xDd257723b86B4947483905cdAcBbBC70fACF2ec0",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "6u5LMGQC2qk9peNibahmRWxGVXrBypk8nhTCcqtiuqMY",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": false,
+   "body_keys": "NoneType"
+  },
+  {
+   "payto": "0xdd257723b86b4947483905cdacbbbc70facf2ec0",
+   "url": "https://stabletravel.dev/api/flightaware/flights/AA521",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    10312,
+    10312
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0xDd257723b86B4947483905cdAcBbBC70fACF2ec0",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "6u5LMGQC2qk9peNibahmRWxGVXrBypk8nhTCcqtiuqMY",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": false,
+   "body_keys": "NoneType"
+  },
+  {
+   "payto": "0xdd257723b86b4947483905cdacbbbc70facf2ec0",
+   "url": "https://stabletravel.dev/api/flightaware/flights/AAL100",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    10312,
+    10312
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0xDd257723b86B4947483905cdAcBbBC70fACF2ec0",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "6u5LMGQC2qk9peNibahmRWxGVXrBypk8nhTCcqtiuqMY",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": false,
+   "body_keys": "NoneType"
+  },
+  {
+   "payto": "0xdd257723b86b4947483905cdacbbbc70facf2ec0",
+   "url": "https://stabletravel.dev/api/flightaware/flights/BA117",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    10312,
+    10312
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0xDd257723b86B4947483905cdAcBbBC70fACF2ec0",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "6u5LMGQC2qk9peNibahmRWxGVXrBypk8nhTCcqtiuqMY",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": false,
+   "body_keys": "NoneType"
+  },
+  {
+   "payto": "0xdd257723b86b4947483905cdacbbbc70facf2ec0",
+   "url": "https://stabletravel.dev/api/flightaware/flights/DL691",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    10312,
+    10312
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0xDd257723b86B4947483905cdAcBbBC70fACF2ec0",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "6u5LMGQC2qk9peNibahmRWxGVXrBypk8nhTCcqtiuqMY",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": false,
+   "body_keys": "NoneType"
+  },
+  {
+   "payto": "0xdd257723b86b4947483905cdacbbbc70facf2ec0",
+   "url": "https://stabletravel.dev/api/flightaware/flights/IBE6275",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    10316,
+    10316
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0xDd257723b86B4947483905cdAcBbBC70fACF2ec0",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "6u5LMGQC2qk9peNibahmRWxGVXrBypk8nhTCcqtiuqMY",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": false,
+   "body_keys": "NoneType"
+  },
+  {
+   "payto": "0xdd257723b86b4947483905cdacbbbc70facf2ec0",
+   "url": "https://stabletravel.dev/api/flightaware/flights/UA1",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    10308,
+    10308
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0xDd257723b86B4947483905cdAcBbBC70fACF2ec0",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "6u5LMGQC2qk9peNibahmRWxGVXrBypk8nhTCcqtiuqMY",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": false,
+   "body_keys": "NoneType"
+  },
+  {
+   "payto": "0xdd257723b86b4947483905cdacbbbc70facf2ec0",
+   "url": "https://stabletravel.dev/api/flightaware/flights/UAL123",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    10312,
+    10312
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0xDd257723b86B4947483905cdAcBbBC70fACF2ec0",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "6u5LMGQC2qk9peNibahmRWxGVXrBypk8nhTCcqtiuqMY",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": false,
+   "body_keys": "NoneType"
+  },
+  {
+   "payto": "0xdd257723b86b4947483905cdacbbbc70facf2ec0",
+   "url": "https://stabletravel.dev/api/seats-aero/search",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    8236,
+    8236
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "20000",
+     "maxAmountRequired": null,
+     "payTo": "0xDd257723b86B4947483905cdAcBbBC70fACF2ec0",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+     "amount": "20000",
+     "maxAmountRequired": null,
+     "payTo": "6u5LMGQC2qk9peNibahmRWxGVXrBypk8nhTCcqtiuqMY",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": false,
+   "body_keys": "NoneType"
+  },
+  {
+   "payto": "0x8c128f1ee62bb5e47867cfbae2ad89be325df1b2",
+   "url": "https://agent-arcade.use.x402atlas.com/gridlock/check",
+   "method": "POST",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    8708,
+    8708
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "5000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:137",
+     "amount": "5000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:42161",
+     "amount": "5000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "error",
+    "hint",
+    "price",
+    "method",
+    "resource",
+    "accepts",
+    "documentation",
+    "llms",
+    "openapi",
+    "contact",
+    "x402Version"
+   ]
+  },
+  {
+   "payto": "0x8c128f1ee62bb5e47867cfbae2ad89be325df1b2",
+   "url": "https://biomedical-grants.use.x402atlas.com/recent",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    11044,
+    11044
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:137",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:42161",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "error",
+    "hint",
+    "price",
+    "method",
+    "resource",
+    "accepts",
+    "documentation",
+    "llms",
+    "openapi",
+    "contact",
+    "x402Version"
+   ]
+  },
+  {
+   "payto": "0x8c128f1ee62bb5e47867cfbae2ad89be325df1b2",
+   "url": "https://bluesky.use.x402atlas.com/posts/details",
+   "method": "POST",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    14100,
+    14100
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:137",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:42161",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "error",
+    "hint",
+    "price",
+    "method",
+    "resource",
+    "accepts",
+    "documentation",
+    "llms",
+    "openapi",
+    "contact",
+    "x402Version"
+   ]
+  },
+  {
+   "payto": "0x8c128f1ee62bb5e47867cfbae2ad89be325df1b2",
+   "url": "https://clinical-trials.use.x402atlas.com/search",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    12284,
+    12284
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:137",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:42161",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "error",
+    "hint",
+    "price",
+    "method",
+    "resource",
+    "accepts",
+    "documentation",
+    "llms",
+    "openapi",
+    "contact",
+    "x402Version"
+   ]
+  },
+  {
+   "payto": "0x8c128f1ee62bb5e47867cfbae2ad89be325df1b2",
+   "url": "https://earthquakes.use.x402atlas.com/recent",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    11680,
+    11680
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "5000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:137",
+     "amount": "5000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:42161",
+     "amount": "5000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "error",
+    "hint",
+    "price",
+    "method",
+    "resource",
+    "accepts",
+    "documentation",
+    "llms",
+    "openapi",
+    "contact",
+    "x402Version"
+   ]
+  },
+  {
+   "payto": "0x8c128f1ee62bb5e47867cfbae2ad89be325df1b2",
+   "url": "https://ebay.use.x402atlas.com/product",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    10348,
+    10348
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "20000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:137",
+     "amount": "20000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:42161",
+     "amount": "20000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "error",
+    "hint",
+    "price",
+    "method",
+    "resource",
+    "accepts",
+    "documentation",
+    "llms",
+    "openapi",
+    "contact",
+    "x402Version"
+   ]
+  },
+  {
+   "payto": "0x8c128f1ee62bb5e47867cfbae2ad89be325df1b2",
+   "url": "https://facebook.use.x402atlas.com/profiles/posts",
+   "method": "POST",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    8400,
+    8400
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:137",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:42161",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "error",
+    "hint",
+    "price",
+    "method",
+    "resource",
+    "accepts",
+    "documentation",
+    "llms",
+    "openapi",
+    "contact",
+    "x402Version"
+   ]
+  },
+  {
+   "payto": "0x8c128f1ee62bb5e47867cfbae2ad89be325df1b2",
+   "url": "https://facebook.use.x402atlas.com/videos/search",
+   "method": "POST",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    8336,
+    8336
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:137",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:42161",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "error",
+    "hint",
+    "price",
+    "method",
+    "resource",
+    "accepts",
+    "documentation",
+    "llms",
+    "openapi",
+    "contact",
+    "x402Version"
+   ]
+  },
+  {
+   "payto": "0x8c128f1ee62bb5e47867cfbae2ad89be325df1b2",
+   "url": "https://fda-drugs.use.x402atlas.com/label",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    13728,
+    13728
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:137",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:42161",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "error",
+    "hint",
+    "price",
+    "method",
+    "resource",
+    "accepts",
+    "documentation",
+    "llms",
+    "openapi",
+    "contact",
+    "x402Version"
+   ]
+  },
+  {
+   "payto": "0x8c128f1ee62bb5e47867cfbae2ad89be325df1b2",
+   "url": "https://flights.use.x402atlas.com/search/:departure/:arrival",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    9148,
+    9148
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "50000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:137",
+     "amount": "50000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:42161",
+     "amount": "50000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "error",
+    "hint",
+    "price",
+    "method",
+    "resource",
+    "accepts",
+    "documentation",
+    "llms",
+    "openapi",
+    "contact",
+    "x402Version"
+   ]
+  },
+  {
+   "payto": "0x8c128f1ee62bb5e47867cfbae2ad89be325df1b2",
+   "url": "https://kwai.use.x402atlas.com/posts/details",
+   "method": "POST",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    9848,
+    9848
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:137",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:42161",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "error",
+    "hint",
+    "price",
+    "method",
+    "resource",
+    "accepts",
+    "documentation",
+    "llms",
+    "openapi",
+    "contact",
+    "x402Version"
+   ]
+  },
+  {
+   "payto": "0x8c128f1ee62bb5e47867cfbae2ad89be325df1b2",
+   "url": "https://kwai.use.x402atlas.com/profiles/posts",
+   "method": "POST",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    12820,
+    12820
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:137",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:42161",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "error",
+    "hint",
+    "price",
+    "method",
+    "resource",
+    "accepts",
+    "documentation",
+    "llms",
+    "openapi",
+    "contact",
+    "x402Version"
+   ]
+  },
+  {
+   "payto": "0x8c128f1ee62bb5e47867cfbae2ad89be325df1b2",
+   "url": "https://linkedin.use.x402atlas.com/posts/lookup",
+   "method": "POST",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    10052,
+    10052
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:137",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:42161",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "error",
+    "hint",
+    "price",
+    "method",
+    "resource",
+    "accepts",
+    "documentation",
+    "llms",
+    "openapi",
+    "contact",
+    "x402Version"
+   ]
+  },
+  {
+   "payto": "0x8c128f1ee62bb5e47867cfbae2ad89be325df1b2",
+   "url": "https://linkedin.use.x402atlas.com/posts/transcript",
+   "method": "POST",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    9480,
+    9480
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:137",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:42161",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "error",
+    "hint",
+    "price",
+    "method",
+    "resource",
+    "accepts",
+    "documentation",
+    "llms",
+    "openapi",
+    "contact",
+    "x402Version"
+   ]
+  },
+  {
+   "payto": "0x8c128f1ee62bb5e47867cfbae2ad89be325df1b2",
+   "url": "https://papers.use.x402atlas.com/search",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    8408,
+    8408
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:137",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:42161",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "error",
+    "hint",
+    "price",
+    "method",
+    "resource",
+    "accepts",
+    "documentation",
+    "llms",
+    "openapi",
+    "contact",
+    "x402Version"
+   ]
+  },
+  {
+   "payto": "0x8c128f1ee62bb5e47867cfbae2ad89be325df1b2",
+   "url": "https://peru-macro.use.x402atlas.com/policy-rate/latest",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    9208,
+    9208
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:137",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:42161",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "error",
+    "hint",
+    "price",
+    "method",
+    "resource",
+    "accepts",
+    "documentation",
+    "llms",
+    "openapi",
+    "contact",
+    "x402Version"
+   ]
+  },
+  {
+   "payto": "0x8c128f1ee62bb5e47867cfbae2ad89be325df1b2",
+   "url": "https://pinterest.use.x402atlas.com/pins/details",
+   "method": "POST",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    11132,
+    11132
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:137",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:42161",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "error",
+    "hint",
+    "price",
+    "method",
+    "resource",
+    "accepts",
+    "documentation",
+    "llms",
+    "openapi",
+    "contact",
+    "x402Version"
+   ]
+  },
+  {
+   "payto": "0x8c128f1ee62bb5e47867cfbae2ad89be325df1b2",
+   "url": "https://polymarket.use.x402atlas.com/search",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    10484,
+    10484
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:137",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:42161",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "error",
+    "hint",
+    "price",
+    "method",
+    "resource",
+    "accepts",
+    "documentation",
+    "llms",
+    "openapi",
+    "contact",
+    "x402Version"
+   ]
+  },
+  {
+   "payto": "0x8c128f1ee62bb5e47867cfbae2ad89be325df1b2",
+   "url": "https://space-weather.use.x402atlas.com/now",
+   "method": "GET",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    11728,
+    11728
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "5000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:137",
+     "amount": "5000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:42161",
+     "amount": "5000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "error",
+    "hint",
+    "price",
+    "method",
+    "resource",
+    "accepts",
+    "documentation",
+    "llms",
+    "openapi",
+    "contact",
+    "x402Version"
+   ]
+  },
+  {
+   "payto": "0x8c128f1ee62bb5e47867cfbae2ad89be325df1b2",
+   "url": "https://threads.use.x402atlas.com/posts/details",
+   "method": "POST",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    12204,
+    12204
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:137",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:42161",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "error",
+    "hint",
+    "price",
+    "method",
+    "resource",
+    "accepts",
+    "documentation",
+    "llms",
+    "openapi",
+    "contact",
+    "x402Version"
+   ]
+  },
+  {
+   "payto": "0x8c128f1ee62bb5e47867cfbae2ad89be325df1b2",
+   "url": "https://tiktok-ads.use.x402atlas.com/ads/search",
+   "method": "POST",
+   "status": [
+    402,
+    402
+   ],
+   "header_len": [
+    8300,
+    8300
+   ],
+   "static": true,
+   "diff_fields": [],
+   "accepts": [
+    {
+     "scheme": "exact",
+     "network": "eip155:8453",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:137",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    },
+    {
+     "scheme": "exact",
+     "network": "eip155:42161",
+     "amount": "10000",
+     "maxAmountRequired": null,
+     "payTo": "0x8C128f1Ee62Bb5e47867CfbAe2ad89be325Df1b2",
+     "maxTimeoutSeconds": 300
+    }
+   ],
+   "body_has_same_accepts": true,
+   "body_keys": [
+    "error",
+    "hint",
+    "price",
+    "method",
+    "resource",
+    "accepts",
+    "documentation",
+    "llms",
+    "openapi",
+    "contact",
+    "x402Version"
+   ]
+  }
+ ]
+}
