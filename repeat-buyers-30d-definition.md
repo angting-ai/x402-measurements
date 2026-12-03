@@ -17,6 +17,7 @@ Written before any December numbers exist, so the cut can't be tuned to the resu
 ## Two ways to say "who" the payer is
 1. **Wallet:** the paying address as-is.
 2. **Funding root:** follow the largest inbound funding transfer backwards, up to 3 hops, before the wallet's first purchase. Stop (don't merge) at any address on the **stop-list**: exchange hot wallets, bridges, faucets/distributors, and the x402 facilitator/relayer addresses. The stop-list is published as a file next to the results so it can be argued with.
+   - *Amendment 2026-12-03 (still before any December data):* besides named addresses, a mechanical rule so the list isn't hand-picked: **any funder that sent USDC to ≥20 distinct addresses in the 30 days before a payer's first purchase is a stop**, whatever it is (exchange, distributor, faucet, one operator's treasury). Results are reported at thresholds 10, 20 and 50 so the choice of 20 can be checked.
 
 ## What gets printed (every rate as k/n next to the %)
 - Per seller and market-wide: repeat buyers / buyers, for wallet and for funding root.
