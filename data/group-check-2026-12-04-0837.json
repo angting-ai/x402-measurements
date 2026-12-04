@@ -1,0 +1,324 @@
+{
+ "measured_utc": "2026-12-04T08:37:53Z",
+ "current_block_height": 455319995,
+ "groups": [
+  {
+   "blockhash": "CTg5BNQivejLSPTFnG7EyNeCj2wxpMTMWvhDuBxzGgUL",
+   "lastValidBlockHeight": 455303000,
+   "blocks_past_expiry": 16995,
+   "mint_height": 455302850,
+   "mint_slot": 477292148,
+   "mint_blockTime_utc": "2026-12-04T07:36:35Z",
+   "hosts": [
+    {
+     "url": "https://stablecrypto.dev/api/defillama/stablecoins",
+     "evm_payTo": "0x124F620b4F3b53559Cd9148c9b1B2773ca104478",
+     "sol_payTo": "GedsrmCHThhYpCVmxBuCVariiXXeVN8iJPtbuXDouJ3K",
+     "x-vercel-id": "iad1::iad1::9h52w-1796373456963-fdaee66fbe51"
+    },
+    {
+     "url": "https://stablejobs.dev/api/coresignal/job-search",
+     "evm_payTo": "0xf04220c87894e7CbC0273F38C18195dAB0db5fe5",
+     "sol_payTo": "DTsX7PxG2Qya5m2Ysfjq4eEYXmmYrmt5MHgJQ7bEQsNT",
+     "x-vercel-id": "iad1::iad1::qqwxw-1796373458230-5dde2aaa331c"
+    },
+    {
+     "url": "https://stablestudio.dev/api/upload",
+     "evm_payTo": "0x07F067959297767c887dbfA3C72379c66E82a045",
+     "sol_payTo": "HqpEDUY3kV423fSAv7iaY3cQiz8qN8qEuGqLsG4s6h2c",
+     "x-vercel-id": "iad1::iad1::4db7c-1796373459435-7c436df68b35"
+    },
+    {
+     "url": "https://stablestudio.io/api/upload",
+     "evm_payTo": "0x07F067959297767c887dbfA3C72379c66E82a045",
+     "sol_payTo": "HqpEDUY3kV423fSAv7iaY3cQiz8qN8qEuGqLsG4s6h2c",
+     "x-vercel-id": "iad1::iad1::t2v4r-1796373460237-1f30a21a5023"
+    },
+    {
+     "url": "https://stabletravel.dev/api/google-flights/search",
+     "evm_payTo": "0xDd257723b86B4947483905cdAcBbBC70fACF2ec0",
+     "sol_payTo": "6u5LMGQC2qk9peNibahmRWxGVXrBypk8nhTCcqtiuqMY",
+     "x-vercel-id": "iad1::iad1::xkk87-1796373460507-81e24650488e"
+    },
+    {
+     "url": "https://stableupload.dev/api/upload",
+     "evm_payTo": "0x06dFF3c8380b5D1799874adA903fc3422882FD6f",
+     "sol_payTo": "95xcrFtRVn2fkoAKiCUKxPpTc1GN8MTyonVwLFfJfzux",
+     "x-vercel-id": "iad1::iad1::dprg8-1796373461114-896359d00f31"
+    }
+   ]
+  },
+  {
+   "blockhash": "54QcwMNaGB1RYDy43HLSuGmsNZZyD6oMYd7yRscrSprH",
+   "lastValidBlockHeight": 455310198,
+   "blocks_past_expiry": 9797,
+   "mint_height": 455310048,
+   "mint_slot": 477299350,
+   "mint_blockTime_utc": "2026-12-04T08:02:19Z",
+   "hosts": [
+    {
+     "url": "https://stableenrich.dev/api/fullenrich/people-search",
+     "evm_payTo": "0x325bdF6F7efAB24a2210c48c1b64cAb2eAe1d430",
+     "sol_payTo": "8EgACpZ16XWEt7YjJPsh1ZheVRZUGmmwQ8nJdmA1o5w4",
+     "x-vercel-id": "iad1::iad1::l2qvn-1796373457454-4a9e91c5cb6a"
+    }
+   ]
+  },
+  {
+   "blockhash": "CyhqgFJj448N3tYtutmjc47WZ6prqiRZ8zdyFuK3TgRQ",
+   "lastValidBlockHeight": 455319138,
+   "blocks_past_expiry": 857,
+   "mint_height": 455318988,
+   "mint_slot": 477308294,
+   "mint_blockTime_utc": "2026-12-04T08:34:16Z",
+   "hosts": [
+    {
+     "url": "https://stable-financial.vercel.app/api/macro/interest-rates/banks",
+     "evm_payTo": "0xBD17480bf6ff056f7b91d9AdC9DfDa001eb7283D",
+     "sol_payTo": "D6GAZpvvLe8aUi9qZEDTXPERHpP3pwAgaeucp9ib1fW",
+     "x-vercel-id": "iad1::iad1::vjczg-1796373456471-e62d1da6411f"
+    },
+    {
+     "url": "https://stablefinance.dev/api/news",
+     "evm_payTo": "0xBD17480bf6ff056f7b91d9AdC9DfDa001eb7283D",
+     "sol_payTo": "D6GAZpvvLe8aUi9qZEDTXPERHpP3pwAgaeucp9ib1fW",
+     "x-vercel-id": "iad1::iad1::dt6wp-1796373457761-7f749f638e99"
+    }
+   ]
+  },
+  {
+   "blockhash": "7KHpDA46t3UHaWnrDYQE88MZ2yKkma84npPTyoFFAbqp",
+   "lastValidBlockHeight": 455319956,
+   "blocks_past_expiry": 39,
+   "mint_height": 455319806,
+   "mint_slot": 477309116,
+   "mint_blockTime_utc": "2026-12-04T08:37:10Z",
+   "hosts": [
+    {
+     "url": "https://stablesocial.dev/api/sc/instagram/user/reels",
+     "evm_payTo": "0xCfA26F13c6C18307033EcE13BBb8F470dA5b4dbE",
+     "sol_payTo": "8VZEQmHM8ADqTSWMtnn3cMmevBaR1E8xrrzm2zf81g2U",
+     "x-vercel-id": "iad1::iad1::xr2qj-1796373458846-feaa47391b09"
+    }
+   ]
+  }
+ ],
+ "cross_host_same_path": [
+  {
+   "url": "https://stablefinance.dev/api/macro/interest-rates/banks",
+   "status": 402,
+   "has_402_doc": true,
+   "same_blockhash_as_origin": true,
+   "same_doc_without_resource_url": true,
+   "same_payTo": true,
+   "origin": "https://stable-financial.vercel.app/api/macro/interest-rates/banks"
+  },
+  {
+   "url": "https://stable-financial.vercel.app/api/news",
+   "status": 402,
+   "has_402_doc": true,
+   "same_blockhash_as_origin": true,
+   "same_doc_without_resource_url": true,
+   "same_payTo": true,
+   "origin": "https://stablefinance.dev/api/news"
+  },
+  {
+   "url": "https://stablejobs.dev/api/defillama/stablecoins",
+   "status": 404,
+   "error": null,
+   "has_402_doc": false
+  },
+  {
+   "url": "https://stablestudio.dev/api/defillama/stablecoins",
+   "status": 404,
+   "error": null,
+   "has_402_doc": false
+  },
+  {
+   "url": "https://stablestudio.io/api/defillama/stablecoins",
+   "status": 404,
+   "error": null,
+   "has_402_doc": false
+  },
+  {
+   "url": "https://stabletravel.dev/api/defillama/stablecoins",
+   "status": 404,
+   "error": null,
+   "has_402_doc": false
+  },
+  {
+   "url": "https://stableupload.dev/api/defillama/stablecoins",
+   "status": 404,
+   "error": null,
+   "has_402_doc": false
+  },
+  {
+   "url": "https://stablecrypto.dev/api/coresignal/job-search",
+   "status": 404,
+   "error": null,
+   "has_402_doc": false
+  },
+  {
+   "url": "https://stablestudio.dev/api/coresignal/job-search",
+   "status": 404,
+   "error": null,
+   "has_402_doc": false
+  },
+  {
+   "url": "https://stablestudio.io/api/coresignal/job-search",
+   "status": 404,
+   "error": null,
+   "has_402_doc": false
+  },
+  {
+   "url": "https://stabletravel.dev/api/coresignal/job-search",
+   "status": 404,
+   "error": null,
+   "has_402_doc": false
+  },
+  {
+   "url": "https://stableupload.dev/api/coresignal/job-search",
+   "status": 404,
+   "error": null,
+   "has_402_doc": false
+  },
+  {
+   "url": "https://stablecrypto.dev/api/upload",
+   "status": 404,
+   "error": null,
+   "has_402_doc": false
+  },
+  {
+   "url": "https://stablejobs.dev/api/upload",
+   "status": 404,
+   "error": null,
+   "has_402_doc": false
+  },
+  {
+   "url": "https://stablestudio.io/api/upload",
+   "status": 402,
+   "has_402_doc": true,
+   "same_blockhash_as_origin": true,
+   "same_doc_without_resource_url": true,
+   "same_payTo": true,
+   "origin": "https://stablestudio.dev/api/upload"
+  },
+  {
+   "url": "https://stabletravel.dev/api/upload",
+   "status": 404,
+   "error": null,
+   "has_402_doc": false
+  },
+  {
+   "url": "https://stableupload.dev/api/upload",
+   "status": 402,
+   "has_402_doc": true,
+   "same_blockhash_as_origin": true,
+   "same_doc_without_resource_url": false,
+   "same_payTo": false,
+   "origin": "https://stablestudio.dev/api/upload"
+  },
+  {
+   "url": "https://stablecrypto.dev/api/upload",
+   "status": 404,
+   "error": null,
+   "has_402_doc": false
+  },
+  {
+   "url": "https://stablejobs.dev/api/upload",
+   "status": 404,
+   "error": null,
+   "has_402_doc": false
+  },
+  {
+   "url": "https://stablestudio.dev/api/upload",
+   "status": 402,
+   "has_402_doc": true,
+   "same_blockhash_as_origin": true,
+   "same_doc_without_resource_url": true,
+   "same_payTo": true,
+   "origin": "https://stablestudio.io/api/upload"
+  },
+  {
+   "url": "https://stabletravel.dev/api/upload",
+   "status": 404,
+   "error": null,
+   "has_402_doc": false
+  },
+  {
+   "url": "https://stableupload.dev/api/upload",
+   "status": 402,
+   "has_402_doc": true,
+   "same_blockhash_as_origin": true,
+   "same_doc_without_resource_url": false,
+   "same_payTo": false,
+   "origin": "https://stablestudio.dev/api/upload"
+  },
+  {
+   "url": "https://stablecrypto.dev/api/google-flights/search",
+   "status": 404,
+   "error": null,
+   "has_402_doc": false
+  },
+  {
+   "url": "https://stablejobs.dev/api/google-flights/search",
+   "status": 404,
+   "error": null,
+   "has_402_doc": false
+  },
+  {
+   "url": "https://stablestudio.dev/api/google-flights/search",
+   "status": 404,
+   "error": null,
+   "has_402_doc": false
+  },
+  {
+   "url": "https://stablestudio.io/api/google-flights/search",
+   "status": 404,
+   "error": null,
+   "has_402_doc": false
+  },
+  {
+   "url": "https://stableupload.dev/api/google-flights/search",
+   "status": 404,
+   "error": null,
+   "has_402_doc": false
+  },
+  {
+   "url": "https://stablecrypto.dev/api/upload",
+   "status": 404,
+   "error": null,
+   "has_402_doc": false
+  },
+  {
+   "url": "https://stablejobs.dev/api/upload",
+   "status": 404,
+   "error": null,
+   "has_402_doc": false
+  },
+  {
+   "url": "https://stablestudio.dev/api/upload",
+   "status": 402,
+   "has_402_doc": true,
+   "same_blockhash_as_origin": true,
+   "same_doc_without_resource_url": true,
+   "same_payTo": true,
+   "origin": "https://stablestudio.io/api/upload"
+  },
+  {
+   "url": "https://stablestudio.io/api/upload",
+   "status": 402,
+   "has_402_doc": true,
+   "same_blockhash_as_origin": true,
+   "same_doc_without_resource_url": true,
+   "same_payTo": true,
+   "origin": "https://stablestudio.dev/api/upload"
+  },
+  {
+   "url": "https://stabletravel.dev/api/upload",
+   "status": 404,
+   "error": null,
+   "has_402_doc": false
+  }
+ ]
+}
